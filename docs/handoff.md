@@ -8,6 +8,8 @@
 
 Real3D-AD 数据由 Real3D-AD 作者发布，采用 CC BY 4.0。原始 PCD 压缩包按字节分卷。训练数据的 `real3D_down` 是从原始点云下采样得到的派生数据。将两个目录放在同一父目录。 [数据来源](https://github.com/M-3LAB/Real3D-AD) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
+下载包和配套 SHA-256 清单按文件列在 GitHub Releases。 [交接附件](https://github.com/12wwwaaa/PointMAE/releases)
+
 在分卷和 `SHA256SUMS` 的下载目录运行：
 
 ```bash
@@ -44,6 +46,23 @@ CUDA_VISIBLE_DEVICES=0 PYTHONPATH=. CUBLAS_WORKSPACE_CONFIG=:4096:8 \
 ```
 
 Release 的归档从仓库根目录解包，内部保留原相对路径。恢复检查点时应核对原运行的配置、权重和数据指纹。变更路径或代码后，训练脚本的恢复校验可能要求新建运行目录。
+
+| 归档 | 内容 |
+| --- | --- |
+| `geometry-checkpoints.tar.gz` | 四阶段顺序重建 v2 及伪缺陷对照权重 |
+| `geometry-earlier-checkpoints.tar.gz` | 顺序重建 v1 和浅层特征对照权重 |
+| `ewc-v1.tar.gz.part-*` | EWC v1 权重 |
+| `ewc-v2.tar.gz.part-*`、`c3dad-control.tar.gz.part-*` | EWC v2 和零惩罚对照的正式实验权重 |
+| `state-diagnostic.tar.gz.part-*` | 状态更新诊断各分支权重 |
+| `c3dad-original-checkpoints.tar.gz` | 本地第一轮 C3D-AD 基线权重 |
+| `recovery-artifacts.tar.gz.part-*` | 恢复测试、代码快照和复现日志 |
+| `evaluation-cache.tar.gz.part-*` | 历史评估热图与训练特征缓存 |
+
+下载同一归档的全部分卷，按文件名顺序拼接。以下以 EWC v2 为例，其他分卷使用同样的方式。
+
+```bash
+cat ewc-v2.tar.gz.part-* | tar -xz -C /path/to/PointMAE
+```
 
 ## 当前状态
 
