@@ -1,0 +1,6 @@
+{
+  "branch": "write_ewc",
+  "steps": 100,
+  "old_normal_output_mse": 0.046646530429522194,
+  "claim": "mechanism diagnostic only; no benchmark conclusion from 100 steps"
+}

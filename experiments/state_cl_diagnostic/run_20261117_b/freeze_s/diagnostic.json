@@ -1,0 +1,6 @@
+{
+  "branch": "freeze_s",
+  "steps": 100,
+  "old_normal_output_mse": 0.0467292753358682,
+  "claim": "mechanism diagnostic only; no benchmark conclusion from 100 steps"
+}

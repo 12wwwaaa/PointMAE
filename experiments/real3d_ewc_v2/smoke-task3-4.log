@@ -1,0 +1,110 @@
+[2026-10-21 22:11:03,328][train_val_ewc_v2.py][line: 213][    INFO] args: Namespace(config='./config.yaml', evaluate=False, local_rank=None, resume='auto', smoke=True, smoke_epochs=1, stop_after_epoch=None, stop_after_task=4)
+[2026-10-21 22:11:03,330][train_val_ewc_v2.py][line: 214][    INFO] config: {'AD_training': True,
+ 'cls_criterion': [{'kwargs': {'weight': 1.0},
+                    'name': 'CLSEntropyLoss',
+                    'type': 'CLSEntropyLoss'}],
+ 'cls_dataset': {'batch_size': 1,
+                 'data_dir': '/data/lxw/datasets/real3D_down',
+                 'test': {'meta_file': '../../data/Real3D/test.json'},
+                 'train': {'meta_file': '../../data/Real3D/train.json'},
+                 'type': 'custom',
+                 'workers': 1},
+ 'cls_training': False,
+ 'criterion': [{'kwargs': {'weight': 1.0},
+                'name': 'FeatureMSELoss',
+                'type': 'FeatureMSELoss'}],
+ 'dataset': {'batch_size': 1,
+             'data_dir': '/data/lxw/datasets/real3D_down',
+             'task_num': [3, 3, 3, 3],
+             'test': {'meta_file': '../../data/Real3D/1/test'},
+             'train': {'meta_file': '../../data/Real3D/1/train'},
+             'type': 'custom',
+             'workers': 1},
+ 'evaluator': {'eval_dir': './result_ewc_v2_3_3_3_3/smoke',
+               'key_metric': 'mean_obj-AUROC_auc',
+               'metrics': {'auc': [{'name': 'std'},
+                                   {'kwargs': {'avgpool_size': [16, 16]},
+                                    'name': 'max'},
+                                   {'name': 'pixel'}]},
+               'save_dir': 'result_ewc_v2_3_3_3_3/'},
+ 'exp_path': '.',
+ 'frozen_layers': ['backbone'],
+ 'log_path': './log_ewc_v2/smoke',
+ 'net': [{'frozen': True,
+          'kwargs': {'checkpoint_path': '../../pretrain_ckp/modelnet_8k.pth',
+                     'data_dir': '/data/lxw/datasets/real3D_down',
+                     'group_size': 128,
+                     'num_group': 8192,
+                     'outlayers': [1, 2, 3, 4],
+                     'pretrained': True},
+          'name': 'backbone',
+          'type': 'models.backbones.pointmae'},
+         {'kwargs': {'activation': 'relu',
+                     'cls_num': 12,
+                     'dim_feedforward': 1024,
+                     'dropout': 0.1,
+                     'feature_jitter': {'prob': 1.0, 'scale': 20.0},
+                     'feature_size': 4096,
+                     'hidden_dim': 256,
+                     'initializer': {'method': 'xavier_uniform'},
+                     'inplanes': 384,
+                     'k': 7,
+                     'mask_ratio': 0.4,
+                     'neighbor_mask': False,
+                     'nhead': 8,
+                     'normalize_before': False,
+                     'num_decoder_layers': 4,
+                     'num_encoder_layers': 4},
+          'name': 'reconstruction',
+          'prev': 'backbone',
+          'type': 'models.reconstructions.UniAD'}],
+ 'port': 15542,
+ 'random_seed': 42,
+ 'save_path': './checkpoints_ewc_v2_3_3_3_3/smoke',
+ 'saver': {'always_save': False,
+           'auto_resume': False,
+           'load_path': '',
+           'log_dir': 'log_ewc_v2/',
+           'save_dir': 'checkpoints_ewc_v2_3_3_3_3/'},
+ 'trainer': {'adversarial_epsilon': 0.1,
+             'adversarial_steps': 5,
+             'adversarial_xi': 1e-06,
+             'checkpoint_freq_epoch': 10,
+             'clip_max_norm': 0.1,
+             'ewc_gamma': 1.0,
+             'ewc_lambda': 1000.0,
+             'kl_loss_weight': 0.01,
+             'lr_scheduler': {'kwargs': {'gamma': 0.1, 'step_size': 800},
+                              'type': 'StepLR'},
+             'max_epoch': 500,
+             'optimizer': {'kwargs': {'betas': [0.9, 0.999],
+                                      'lr': 0.0001,
+                                      'weight_decay': 0.0001},
+                           'type': 'AdamW'},
+             'print_freq_step': 1,
+             'tb_freq_step': 1,
+             'use_kl_loss': True,
+             'val_freq_epoch': 100},
+ 'version': 'v1.0.0'}
+[2026-10-21 22:11:05,334][train_val_ewc_v2.py][line: 249][    INFO] layers: ['backbone', 'reconstruction']
+[2026-10-21 22:11:05,334][train_val_ewc_v2.py][line: 250][    INFO] active layers: ['reconstruction']
+[2026-10-21 22:11:05,422][custom_dataset.py][line:  28][    INFO] building CustomDataset from: ../../data/Real3D/1/train_3_3_3_3.json
+[2026-10-21 22:11:05,423][custom_dataset.py][line:  28][    INFO] building CustomDataset from: ../../data/Real3D/1/test_3_3_3_3.json
+[2026-10-21 22:11:05,442][train_val_ewc_v2.py][line: 304][    INFO] Resuming phase=boundary task=2 epoch=1
+[2026-10-21 22:11:05,443][train_val_ewc_v2.py][line: 308][    INFO] EWC v2 run: smoke=True lambda=1000.0 signature=e3730c532505919607f11670ed401bc43ac5a10324bf331437ecdd824462e0a1
+[2026-10-21 22:11:05,443][train_val_ewc_v2.py][line: 309][ WARNING] Repository comparison: original RPP/update/optimizer behavior retained; lazy KAA checkpoint buffers restored strictly; RPP gradient issue remains
+[2026-10-21 22:11:05,574][train_val_ewc_v2.py][line: 336][    INFO] Training on Task 3: 12 samples, 12 batches, start_epoch=0/1
+[2026-10-21 22:11:16,752][train_val_ewc_v2.py][line: 648][    INFO] Task 3 Epoch 1 batch 1 EWC penalty=6.1637171e-14 EWC_grad=3.485213e-07 task_grad=1.279497
+[2026-10-21 22:11:16,763][train_val_ewc_v2.py][line: 666][    INFO] Epoch: [1/500]	Iter: [1/6000]	Time 11.18 (11.18)	Data 0.16 (0.16)	Loss 1.14600 (1.14600)	Loss_KL 4.11304 (4.11304)	LR 1.00000	
+[2026-10-21 22:11:31,160][train_val_ewc_v2.py][line: 648][    INFO] Task 3 Epoch 1 batch 2 EWC penalty=0.0012191432 EWC_grad=0.094514318 task_grad=1.0861146
+[2026-10-21 22:11:31,168][train_val_ewc_v2.py][line: 666][    INFO] Epoch: [1/500]	Iter: [2/6000]	Time 14.40 (14.40)	Data 0.00 (0.00)	Loss 1.08617 (1.08617)	Loss_KL 4.30670 (4.30670)	LR 1.00000	
+[2026-10-21 22:11:40,247][train_val_ewc_v2.py][line: 405][    INFO] Consolidated EWC at END of Task 3: parameters=64 batches=2 tasks=3
+[2026-10-21 22:11:42,569][train_val_ewc_v2.py][line: 411][    INFO] Task 3 complete; resumable checkpoint: ./checkpoints_ewc_v2_3_3_3_3/smoke/latest_v2.pth.tar
+[2026-10-21 22:11:42,723][train_val_ewc_v2.py][line: 336][    INFO] Training on Task 4: 12 samples, 12 batches, start_epoch=0/1
+[2026-10-21 22:11:57,204][train_val_ewc_v2.py][line: 648][    INFO] Task 4 Epoch 1 batch 1 EWC penalty=8.0451908e-14 EWC_grad=3.9239666e-07 task_grad=1.0373129
+[2026-10-21 22:11:57,214][train_val_ewc_v2.py][line: 666][    INFO] Epoch: [1/500]	Iter: [1/6000]	Time 14.49 (14.49)	Data 0.16 (0.16)	Loss 0.99045 (0.99045)	Loss_KL 4.37120 (4.37120)	LR 1.00000	
+[2026-10-21 22:12:07,224][train_val_ewc_v2.py][line: 648][    INFO] Task 4 Epoch 1 batch 2 EWC penalty=0.0013012106 EWC_grad=0.09772706 task_grad=0.92944288
+[2026-10-21 22:12:07,229][train_val_ewc_v2.py][line: 666][    INFO] Epoch: [1/500]	Iter: [2/6000]	Time 10.01 (10.01)	Data 0.00 (0.00)	Loss 0.88555 (0.88555)	Loss_KL 2.62759 (2.62759)	LR 1.00000	
+[2026-10-21 22:12:17,066][train_val_ewc_v2.py][line: 405][    INFO] Consolidated EWC at END of Task 4: parameters=64 batches=2 tasks=4
+[2026-10-21 22:12:21,939][train_val_ewc_v2.py][line: 411][    INFO] Task 4 complete; resumable checkpoint: ./checkpoints_ewc_v2_3_3_3_3/smoke/latest_v2.pth.tar
+[2026-10-21 22:12:21,939][train_val_ewc_v2.py][line: 413][    INFO] Requested stop after Task 4

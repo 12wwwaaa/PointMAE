@@ -1,0 +1,18 @@
+PROTOCOL_VERIFIED [{"task": 1, "train_classes": ["fish", "seahorse", "toffees"], "test_classes": ["fish", "seahorse", "toffees"], "samples": {"train": 12, "test": 300}}, {"task": 2, "train_classes": ["car", "chicken", "gemstone"], "test_classes": ["car", "chicken", "fish", "gemstone", "seahorse", "toffees"], "samples": {"train": 12, "test": 606}}, {"task": 3, "train_classes": ["candybar", "duck", "starfish"], "test_classes": ["candybar", "car", "chicken", "duck", "fish", "gemstone", "seahorse", "starfish", "toffees"], "samples": {"train": 12, "test": 906}}, {"task": 4, "train_classes": ["airplane", "diamond", "shell"], "test_classes": ["airplane", "candybar", "car", "chicken", "diamond", "duck", "fish", "gemstone", "seahorse", "shell", "starfish", "toffees"], "samples": {"train": 12, "test": 1206}}]
+2026-10-21T22:52:18+08:00
+START config_control.yaml GPU=0 log=formal-control-gpu0.log
+ARM_COMPLETE checkpoints_ewc_v2_3_3_3_3_control/latest_v2.pth.tar
+CONTINUAL_METRICS_SAVED checkpoints_ewc_v2_3_3_3_3_control/continual_summary.json
+2026-10-27T11:46:52+08:00
+START config.yaml GPU=0 log=formal-ewc-gpu0.log
+PROTOCOL_VERIFIED [{"task": 1, "train_classes": ["fish", "seahorse", "toffees"], "test_classes": ["fish", "seahorse", "toffees"], "samples": {"train": 12, "test": 300}}, {"task": 2, "train_classes": ["car", "chicken", "gemstone"], "test_classes": ["car", "chicken", "fish", "gemstone", "seahorse", "toffees"], "samples": {"train": 12, "test": 606}}, {"task": 3, "train_classes": ["candybar", "duck", "starfish"], "test_classes": ["candybar", "car", "chicken", "duck", "fish", "gemstone", "seahorse", "starfish", "toffees"], "samples": {"train": 12, "test": 906}}, {"task": 4, "train_classes": ["airplane", "diamond", "shell"], "test_classes": ["airplane", "candybar", "car", "chicken", "diamond", "duck", "fish", "gemstone", "seahorse", "shell", "starfish", "toffees"], "samples": {"train": 12, "test": 1206}}]
+2026-10-30T12:32:34+08:00
+START config_control.yaml GPU=0 log=formal-control-gpu0.log
+ARM_COMPLETE checkpoints_ewc_v2_3_3_3_3_control/latest_v2.pth.tar
+CONTINUAL_METRICS_SAVED checkpoints_ewc_v2_3_3_3_3_control/continual_summary.json
+2026-10-30T12:32:52+08:00
+START config.yaml GPU=0 log=formal-ewc-gpu0.log
+ARM_COMPLETE checkpoints_ewc_v2_3_3_3_3/latest_v2.pth.tar
+CONTINUAL_METRICS_SAVED checkpoints_ewc_v2_3_3_3_3/continual_summary.json
+2026-11-03T21:07:06+08:00
+PAIRED_EXPERIMENT_COMPLETE

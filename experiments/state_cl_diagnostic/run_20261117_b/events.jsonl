@@ -1,0 +1,19 @@
+{"phase": "importance", "kind": "static", "seconds": 0.48119187355041504, "protected_tensors": 64, "wk_tensors": 0, "time": "2026-11-17 23:37:46"}
+{"phase": "importance", "kind": "write_same", "seconds": 0.9489791393280029, "protected_tensors": 130, "wk_tensors": 24, "time": "2026-11-17 23:37:47"}
+{"phase": "importance", "kind": "write_pair", "seconds": 1.2924389839172363, "protected_tensors": 130, "wk_tensors": 24, "time": "2026-11-17 23:37:49"}
+{"phase": "prepared", "memory_records": 3, "memory_bytes": 38043648, "target_bytes": 2654208, "budget_bytes": 67108864, "old_estimation_samples": 12, "current_samples": 12, "feature_shapes": [[1, 384, 8192], [1, 384, 8192], [1, 384, 8192]], "teacher_output_positions": "64 evenly spaced tokens per complete cloud", "seed": 42, "steps": 100, "reference": "Task1 last teacher; RPP computation omitted in ALL diagnostic branches; cached frozen features; not original v2 exact continuation", "old_data_access": "Task1 training read once for diagnostic fork; not replay-free", "importance_scale": "Gaussian NLL score divided by D/2 = mean MSE score", "time": "2026-11-17 23:37:49"}
+{"phase": "verification", "passed": true, "time": "2026-11-17 23:37:56"}
+{"phase": "branch_complete", "branch": "original", "steps": 100, "old_normal_output_mse": 0.04671365146835645, "claim": "mechanism diagnostic only; no benchmark conclusion from 100 steps", "time": "2026-11-17 23:38:36"}
+{"phase": "branch_complete", "branch": "ewc", "steps": 100, "old_normal_output_mse": 0.046632240215937294, "claim": "mechanism diagnostic only; no benchmark conclusion from 100 steps", "time": "2026-11-17 23:39:21"}
+{"phase": "branch_complete", "branch": "freeze_s", "steps": 100, "old_normal_output_mse": 0.0467292753358682, "claim": "mechanism diagnostic only; no benchmark conclusion from 100 steps", "time": "2026-11-17 23:39:58"}
+{"phase": "branch_complete", "branch": "write_only", "steps": 100, "old_normal_output_mse": 1.9550644362690644e-08, "claim": "mechanism diagnostic only; no benchmark conclusion from 100 steps", "time": "2026-11-17 23:40:31"}
+{"phase": "branch_complete", "branch": "small_beta", "steps": 100, "old_normal_output_mse": 0.046730075031518936, "claim": "mechanism diagnostic only; no benchmark conclusion from 100 steps", "time": "2026-11-17 23:41:09"}
+{"phase": "branch_complete", "branch": "response", "steps": 100, "old_normal_output_mse": 0.04632211724917094, "claim": "mechanism diagnostic only; no benchmark conclusion from 100 steps", "time": "2026-11-17 23:41:55"}
+{"phase": "branch_complete", "branch": "write_ewc", "steps": 100, "old_normal_output_mse": 0.046646530429522194, "claim": "mechanism diagnostic only; no benchmark conclusion from 100 steps", "time": "2026-11-17 23:42:49"}
+{"phase": "evaluation_complete", "branch": "original", "time": "2026-11-18 00:02:01"}
+{"phase": "evaluation_complete", "branch": "ewc", "time": "2026-11-18 00:20:19"}
+{"phase": "evaluation_complete", "branch": "freeze_s", "time": "2026-11-18 00:38:41"}
+{"phase": "evaluation_complete", "branch": "write_only", "time": "2026-11-18 00:56:55"}
+{"phase": "evaluation_complete", "branch": "small_beta", "time": "2026-11-18 01:15:13"}
+{"phase": "evaluation_complete", "branch": "response", "time": "2026-11-18 01:33:32"}
+{"phase": "evaluation_complete", "branch": "write_ewc", "time": "2026-11-18 01:51:45"}

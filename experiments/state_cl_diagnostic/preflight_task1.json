@@ -1,0 +1,358 @@
+{
+  "read_only": true,
+  "root": "/data/lxw/C3DAD",
+  "sources": {
+    "tools/train_val_ewc_v2.py": {
+      "exists": true,
+      "sha256": "587f0252a238b2db788c180c81cd0ec4b4380ab2d590544857015bf7209bc364"
+    },
+    "tools/ewc_utils_v2.py": {
+      "exists": true,
+      "sha256": "f1c72fd15f01f0caca84ce8905af4bbc8a0b979b84303eb5f8d58a5cfa34bea8"
+    },
+    "models/reconstructions/uniad.py": {
+      "exists": true,
+      "sha256": "b26848ba76b5c7f38195e074feac77656c51b85884b3629ff9d09ce85c9ea140"
+    },
+    "utils/ConstrainedSGD.py": {
+      "exists": true,
+      "sha256": "ed505d76f4f6868ce380039fab66c2a40652b42dea140d3e81f9754498cd0319"
+    },
+    "datasets/custom_dataset.py": {
+      "exists": true,
+      "sha256": "f5eb7ad20a012ce276e14e58c2c92a3092444d04871294ea2da177108b45c86d"
+    },
+    "utils/eval_helper.py": {
+      "exists": true,
+      "sha256": "94f1b3fabd8a0b9e64d0206b423943c3344c083b98de3530674b2b845f31d79e"
+    }
+  },
+  "git_head": {
+    "exit": 0,
+    "stdout": "6a4fde5f7fbefc313619fbf2179a2390220dd874",
+    "stderr": ""
+  },
+  "git_status": {
+    "exit": 0,
+    "stdout": "M experiments/real3d/config.yaml\n M tools/train_val.py\n?? .venv/\n?? Pointnet2_PyTorch/\n?? easydict.py.before-official-install\n?? environment-repair-freeze.txt\n?? environment-repair-training.log\n?? ewc_eval_summary.txt\n?? experiments/real3d_ewc/\n?? experiments/real3d_ewc_v2/\n?? experiments/state_cl_diagnostic/\n?? tools/check_ewc_recovery_v2.py\n?? tools/debug_recovery_step_v2.py\n?? tools/diagnose_recovery_v2.py\n?? tools/ewc_utils.py\n?? tools/ewc_utils_v2.py\n?? tools/record_protocol_v2.py\n?? tools/summarize_continual_v2.py\n?? tools/test_ewc_utils_v2.py\n?? tools/test_train_flow_v2.py\n?? tools/train_val.py.before-env-repair\n?? tools/train_val_ewc.py\n?? tools/train_val_ewc.py.before_task2\n?? tools/train_val_ewc_v2.py\n?? training-gpu0.log",
+    "stderr": ""
+  },
+  "gpu": {
+    "exit": 0,
+    "stdout": "index, name, memory.used [MiB], utilization.gpu [%]\n0, NVIDIA GeForce RTX 4090 D, 1487 MiB, 34 %\n1, NVIDIA GeForce RTX 4090 D, 1487 MiB, 34 %\n2, NVIDIA GeForce RTX 4090 D, 1035 MiB, 36 %\n3, NVIDIA GeForce RTX 4090 D, 1035 MiB, 36 %\n4, NVIDIA GeForce RTX 4090 D, 15 MiB, 0 %",
+    "stderr": ""
+  },
+  "gpu_processes": {
+    "exit": 0,
+    "stdout": "gpu_uuid, pid, used_gpu_memory [MiB]\nGPU-f72c1f33-05a5-4679-9333-cae5820de3c0, 3346655, 1464 MiB\nGPU-a2b0eac7-c99f-9668-6ad1-afa6c874561b, 3346656, 1464 MiB\nGPU-5ca1a50b-0576-1d68-0895-f4d653279440, 3394505, 1012 MiB\nGPU-8429768d-a96a-3b67-20ee-32b97d9564df, 3394506, 1012 MiB",
+    "stderr": ""
+  },
+  "training_processes": {
+    "exit": 1,
+    "stdout": "",
+    "stderr": ""
+  },
+  "source_excerpts": {
+    "tools/train_val_ewc_v2.py": [
+      "53: def update_ema_variables(model, ema_model, alpha, global_step, active_layers):",
+      "76: module.load_state_dict(model_state_dict)",
+      "197: run_signature = hashlib.sha256(json.dumps(signature_data, sort_keys=True, default=str).encode()).hexdigest()",
+      "202: source_hashes = {name: hashlib.sha256((repository / name).read_bytes()).hexdigest()",
+      "289: if recovery.get(\"format_version\") != 2 or recovery.get(\"signature\") != run_signature:",
+      "291: if recovery.get(\"source_hashes\", source_hashes) != source_hashes:",
+      "310: logger.info(\"EWC v2 run: smoke=%s lambda=%s signature=%s\", args.smoke, config.trainer.ewc_lambda, run_signature)",
+      "320: previous_best = os.path.join(config.save_path, \"task_%d_best.pth.tar\" % i)",
+      "325: optimizer = constrainedSGD",
+      "343: \"format_version\": 2, \"signature\": run_signature, \"source_hashes\": source_hashes,",
+      "366: raw.eval()"
+    ],
+    "tools/ewc_utils_v2.py": [
+      "83: raw.eval()",
+      "89: grads = torch.autograd.grad(loss, tuple(params.values()), allow_unused=True)"
+    ],
+    "models/reconstructions/uniad.py": [
+      "663: self.register_buffer('S', None, persistent=True)",
+      "700: self.S = vTphik.detach()",
+      "710: S_new = self.S - voldk + vnewk",
+      "711: output = torch.einsum(\"bdm, bnm -> bnd\", S_new, phi_q)",
+      "713: self.S = S_new.detach()",
+      "717: self.S = vTphik.detach()"
+    ],
+    "utils/ConstrainedSGD.py": [
+      "28: def add_feature_matrix(self, feature_matrix, logger):"
+    ],
+    "datasets/custom_dataset.py": [],
+    "utils/eval_helper.py": []
+  },
+  "config": {
+    "path": "/data/lxw/C3DAD/experiments/real3d_ewc_v2/config.yaml",
+    "batch_size": 1,
+    "task_num": [
+      3,
+      3,
+      3,
+      3
+    ],
+    "trainer": {
+      "max_epoch": 500,
+      "clip_max_norm": 0.1,
+      "val_freq_epoch": 100,
+      "print_freq_step": 1,
+      "tb_freq_step": 1,
+      "adversarial_epsilon": 0.1,
+      "adversarial_xi": 1e-06,
+      "adversarial_steps": 5,
+      "ewc_lambda": 1000.0,
+      "ewc_gamma": 1.0,
+      "checkpoint_freq_epoch": 10,
+      "kl_loss_weight": 0.01,
+      "use_kl_loss": true,
+      "lr_scheduler": {
+        "type": "StepLR",
+        "kwargs": {
+          "step_size": 800,
+          "gamma": 0.1
+        }
+      },
+      "optimizer": {
+        "type": "AdamW",
+        "kwargs": {
+          "lr": 0.0001,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "weight_decay": 0.0001
+        }
+      }
+    },
+    "saver": {
+      "auto_resume": false,
+      "always_save": false,
+      "load_path": "",
+      "save_dir": "checkpoints_ewc_v2_3_3_3_3/",
+      "log_dir": "log_ewc_v2/"
+    }
+  },
+  "checkpoint_inventory": [
+    {
+      "name": "latest_v2.pth.tar",
+      "bytes": 228546405
+    },
+    {
+      "name": "task_1_best.pth.tar",
+      "bytes": 313525993
+    },
+    {
+      "name": "task_1_last.pth.tar",
+      "bytes": 365181033
+    },
+    {
+      "name": "task_2_best.pth.tar",
+      "bytes": 228446253
+    },
+    {
+      "name": "task_2_last.pth.tar",
+      "bytes": 228446253
+    },
+    {
+      "name": "task_3_best.pth.tar",
+      "bytes": 228446317
+    },
+    {
+      "name": "task_3_last.pth.tar",
+      "bytes": 228446253
+    },
+    {
+      "name": "task_4_best.pth.tar",
+      "bytes": 228446317
+    },
+    {
+      "name": "task_4_last.pth.tar",
+      "bytes": 228547389
+    }
+  ],
+  "checkpoint": {
+    "path": "/data/lxw/C3DAD/experiments/real3d_ewc_v2/checkpoints_ewc_v2_3_3_3_3/task_1_last.pth.tar",
+    "bytes": 365181033,
+    "format_version": 2,
+    "task_id": 1,
+    "epoch": 500,
+    "phase": "boundary",
+    "smoke": false,
+    "importance_count": 64,
+    "importance_estimator": "per_sample_reconstruction_gradient_squared",
+    "memory_states": {
+      "module.reconstruction.transformer.encoder.layers.0.self_attn.S": {
+        "shape": [
+          1,
+          256,
+          10
+        ],
+        "finite": true
+      },
+      "module.reconstruction.transformer.encoder.layers.1.self_attn.S": {
+        "shape": [
+          1,
+          256,
+          10
+        ],
+        "finite": true
+      },
+      "module.reconstruction.transformer.encoder.layers.2.self_attn.S": {
+        "shape": [
+          1,
+          256,
+          10
+        ],
+        "finite": true
+      },
+      "module.reconstruction.transformer.encoder.layers.3.self_attn.S": {
+        "shape": [
+          1,
+          256,
+          10
+        ],
+        "finite": true
+      },
+      "module.reconstruction.transformer.decoder.layers.0.self_attn.S": {
+        "shape": [
+          1,
+          256,
+          10
+        ],
+        "finite": true
+      },
+      "module.reconstruction.transformer.decoder.layers.0.multihead_attn.S": {
+        "shape": [
+          1,
+          256,
+          10
+        ],
+        "finite": true
+      },
+      "module.reconstruction.transformer.decoder.layers.1.self_attn.S": {
+        "shape": [
+          1,
+          256,
+          10
+        ],
+        "finite": true
+      },
+      "module.reconstruction.transformer.decoder.layers.1.multihead_attn.S": {
+        "shape": [
+          1,
+          256,
+          10
+        ],
+        "finite": true
+      },
+      "module.reconstruction.transformer.decoder.layers.2.self_attn.S": {
+        "shape": [
+          1,
+          256,
+          10
+        ],
+        "finite": true
+      },
+      "module.reconstruction.transformer.decoder.layers.2.multihead_attn.S": {
+        "shape": [
+          1,
+          256,
+          10
+        ],
+        "finite": true
+      },
+      "module.reconstruction.transformer.decoder.layers.3.self_attn.S": {
+        "shape": [
+          1,
+          256,
+          10
+        ],
+        "finite": true
+      },
+      "module.reconstruction.transformer.decoder.layers.3.multihead_attn.S": {
+        "shape": [
+          1,
+          256,
+          10
+        ],
+        "finite": true
+      }
+    },
+    "write_parameters": {
+      "module.reconstruction.transformer.encoder.layers.0.self_attn.Wk.weight": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.encoder.layers.0.self_attn.Wk.bias": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.encoder.layers.1.self_attn.Wk.weight": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.encoder.layers.1.self_attn.Wk.bias": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.encoder.layers.2.self_attn.Wk.weight": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.encoder.layers.2.self_attn.Wk.bias": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.encoder.layers.3.self_attn.Wk.weight": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.encoder.layers.3.self_attn.Wk.bias": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.decoder.layers.0.self_attn.Wk.weight": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.decoder.layers.0.self_attn.Wk.bias": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.decoder.layers.0.multihead_attn.Wk.weight": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.decoder.layers.0.multihead_attn.Wk.bias": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.decoder.layers.1.self_attn.Wk.weight": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.decoder.layers.1.self_attn.Wk.bias": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.decoder.layers.1.multihead_attn.Wk.weight": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.decoder.layers.1.multihead_attn.Wk.bias": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.decoder.layers.2.self_attn.Wk.weight": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.decoder.layers.2.self_attn.Wk.bias": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.decoder.layers.2.multihead_attn.Wk.weight": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.decoder.layers.2.multihead_attn.Wk.bias": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.decoder.layers.3.self_attn.Wk.weight": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.decoder.layers.3.self_attn.Wk.bias": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.decoder.layers.3.multihead_attn.Wk.weight": {
+        "importance_present": false
+      },
+      "module.reconstruction.transformer.decoder.layers.3.multihead_attn.Wk.bias": {
+        "importance_present": false
+      }
+    }
+  }
+}

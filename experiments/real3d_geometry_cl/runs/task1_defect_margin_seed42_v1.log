@@ -1,0 +1,82 @@
+Prepared fit cloud 1/9
+Prepared fit cloud 2/9
+Prepared fit cloud 3/9
+Prepared fit cloud 4/9
+Prepared fit cloud 5/9
+Prepared fit cloud 6/9
+Prepared fit cloud 7/9
+Prepared fit cloud 8/9
+Prepared fit cloud 9/9
+Epoch 1/500 clean_mse=0.755278 margin_clean_mse=0.755332 margin=0.975798
+Epoch 10/500 clean_mse=0.044269 margin_clean_mse=0.044993 margin=0.901674
+Epoch 20/500 clean_mse=0.022824 margin_clean_mse=0.024328 margin=0.751106
+Epoch 30/500 clean_mse=0.019055 margin_clean_mse=0.020379 margin=0.752289
+Epoch 40/500 clean_mse=0.017891 margin_clean_mse=0.018936 margin=0.709107
+Epoch 50/500 clean_mse=0.015695 margin_clean_mse=0.017577 margin=0.657421
+Epoch 60/500 clean_mse=0.014725 margin_clean_mse=0.016364 margin=0.679324
+Epoch 70/500 clean_mse=0.013605 margin_clean_mse=0.015635 margin=0.663215
+Epoch 80/500 clean_mse=0.012777 margin_clean_mse=0.014859 margin=0.630770
+Epoch 90/500 clean_mse=0.012240 margin_clean_mse=0.014230 margin=0.652013
+Epoch 100/500 clean_mse=0.012373 margin_clean_mse=0.013982 margin=0.588318
+Epoch 110/500 clean_mse=0.011617 margin_clean_mse=0.013827 margin=0.620097
+Epoch 120/500 clean_mse=0.010850 margin_clean_mse=0.013358 margin=0.602652
+Epoch 130/500 clean_mse=0.011388 margin_clean_mse=0.013106 margin=0.577768
+Epoch 140/500 clean_mse=0.010842 margin_clean_mse=0.012700 margin=0.568874
+Epoch 150/500 clean_mse=0.010350 margin_clean_mse=0.012566 margin=0.603981
+Epoch 160/500 clean_mse=0.009782 margin_clean_mse=0.012122 margin=0.555302
+Epoch 170/500 clean_mse=0.009596 margin_clean_mse=0.011830 margin=0.527572
+Epoch 180/500 clean_mse=0.009028 margin_clean_mse=0.011741 margin=0.528823
+Epoch 190/500 clean_mse=0.008880 margin_clean_mse=0.011533 margin=0.508573
+Epoch 200/500 clean_mse=0.008473 margin_clean_mse=0.011566 margin=0.532113
+Epoch 210/500 clean_mse=0.008214 margin_clean_mse=0.011367 margin=0.524463
+Epoch 220/500 clean_mse=0.008872 margin_clean_mse=0.010679 margin=0.517479
+Epoch 230/500 clean_mse=0.008119 margin_clean_mse=0.010323 margin=0.482428
+Epoch 240/500 clean_mse=0.007764 margin_clean_mse=0.010091 margin=0.499441
+Epoch 250/500 clean_mse=0.007573 margin_clean_mse=0.010163 margin=0.449424
+Epoch 260/500 clean_mse=0.007357 margin_clean_mse=0.009775 margin=0.475190
+Epoch 270/500 clean_mse=0.007310 margin_clean_mse=0.009783 margin=0.476093
+Epoch 280/500 clean_mse=0.007235 margin_clean_mse=0.009635 margin=0.455223
+Epoch 290/500 clean_mse=0.007985 margin_clean_mse=0.009882 margin=0.458455
+Epoch 300/500 clean_mse=0.006820 margin_clean_mse=0.009445 margin=0.470131
+Epoch 310/500 clean_mse=0.006792 margin_clean_mse=0.009555 margin=0.443228
+Epoch 320/500 clean_mse=0.006676 margin_clean_mse=0.009360 margin=0.429153
+Epoch 330/500 clean_mse=0.007730 margin_clean_mse=0.009354 margin=0.411150
+Epoch 340/500 clean_mse=0.007295 margin_clean_mse=0.008917 margin=0.393509
+Epoch 350/500 clean_mse=0.006607 margin_clean_mse=0.008933 margin=0.465864
+Epoch 360/500 clean_mse=0.006575 margin_clean_mse=0.009375 margin=0.398816
+Epoch 370/500 clean_mse=0.006244 margin_clean_mse=0.008611 margin=0.391876
+Epoch 380/500 clean_mse=0.006253 margin_clean_mse=0.008624 margin=0.391827
+Epoch 390/500 clean_mse=0.006164 margin_clean_mse=0.008710 margin=0.395268
+Epoch 400/500 clean_mse=0.006392 margin_clean_mse=0.008735 margin=0.412427
+Epoch 410/500 clean_mse=0.006194 margin_clean_mse=0.008645 margin=0.433568
+Epoch 420/500 clean_mse=0.006061 margin_clean_mse=0.007920 margin=0.379616
+Epoch 430/500 clean_mse=0.005995 margin_clean_mse=0.008577 margin=0.359569
+Epoch 440/500 clean_mse=0.006341 margin_clean_mse=0.008196 margin=0.418704
+Epoch 450/500 clean_mse=0.005965 margin_clean_mse=0.008797 margin=0.355128
+Epoch 460/500 clean_mse=0.006238 margin_clean_mse=0.008182 margin=0.382143
+Epoch 470/500 clean_mse=0.005900 margin_clean_mse=0.008876 margin=0.362399
+Epoch 480/500 clean_mse=0.005799 margin_clean_mse=0.007567 margin=0.333615
+Epoch 490/500 clean_mse=0.005637 margin_clean_mse=0.007980 margin=0.353608
+Epoch 500/500 clean_mse=0.005688 margin_clean_mse=0.008421 margin=0.355887
+development fish {'reconstruction': {'obj-AUROC': 1.0, 'pixel-AUROC': 0.5687168434274438}, 'defect_margin': {'obj-AUROC': 1.0, 'pixel-AUROC': 0.5748378468047965}, 'nearest_neighbor': {'obj-AUROC': 1.0, 'pixel-AUROC': 0.5930663373557983}}
+development seahorse {'reconstruction': {'obj-AUROC': 0.75, 'pixel-AUROC': 0.5421413316256831}, 'defect_margin': {'obj-AUROC': 0.75, 'pixel-AUROC': 0.5398138006982393}, 'nearest_neighbor': {'obj-AUROC': 1.0, 'pixel-AUROC': 0.5584109465695204}}
+development toffees {'reconstruction': {'obj-AUROC': 0.75, 'pixel-AUROC': 0.5413762256375227}, 'defect_margin': {'obj-AUROC': 0.75, 'pixel-AUROC': 0.5277969823542805}, 'nearest_neighbor': {'obj-AUROC': 0.75, 'pixel-AUROC': 0.5707779909684274}}
+real_test fish 20 clouds
+real_test fish 40 clouds
+real_test fish 60 clouds
+real_test fish 80 clouds
+real_test fish 100 clouds
+real_test fish {'reconstruction': {'obj-AUROC': 0.6836, 'pixel-AUROC': 0.6310028219165893}, 'defect_margin': {'obj-AUROC': 0.7948000000000001, 'pixel-AUROC': 0.6236803252648587}, 'nearest_neighbor': {'obj-AUROC': 0.6912, 'pixel-AUROC': 0.6812695282981982}}
+real_test seahorse 20 clouds
+real_test seahorse 40 clouds
+real_test seahorse 60 clouds
+real_test seahorse 80 clouds
+real_test seahorse 100 clouds
+real_test seahorse {'reconstruction': {'obj-AUROC': 0.6407999999999999, 'pixel-AUROC': 0.4794144616780683}, 'defect_margin': {'obj-AUROC': 0.7292, 'pixel-AUROC': 0.4966376402694133}, 'nearest_neighbor': {'obj-AUROC': 0.6908, 'pixel-AUROC': 0.5329024142308018}}
+real_test toffees 20 clouds
+real_test toffees 40 clouds
+real_test toffees 60 clouds
+real_test toffees 80 clouds
+real_test toffees 100 clouds
+real_test toffees {'reconstruction': {'obj-AUROC': 0.7152, 'pixel-AUROC': 0.6224904166688028}, 'defect_margin': {'obj-AUROC': 0.7176000000000001, 'pixel-AUROC': 0.5929682498411744}, 'nearest_neighbor': {'obj-AUROC': 0.6911999999999999, 'pixel-AUROC': 0.7209941114782745}}
+TASK 1 PILOT COMPLETE

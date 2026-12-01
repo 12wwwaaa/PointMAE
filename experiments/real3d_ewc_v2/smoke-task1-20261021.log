@@ -1,0 +1,171 @@
+[2026-10-21 22:04:03,460][train_val_ewc_v2.py][line: 202][    INFO] args: Namespace(config='./config.yaml', evaluate=False, local_rank=None, resume=None, smoke=True, smoke_epochs=1, stop_after_task=1)
+[2026-10-21 22:04:03,461][train_val_ewc_v2.py][line: 203][    INFO] config: {'AD_training': True,
+ 'cls_criterion': [{'kwargs': {'weight': 1.0},
+                    'name': 'CLSEntropyLoss',
+                    'type': 'CLSEntropyLoss'}],
+ 'cls_dataset': {'batch_size': 1,
+                 'data_dir': '/data/lxw/datasets/real3D_down',
+                 'test': {'meta_file': '../../data/Real3D/test.json'},
+                 'train': {'meta_file': '../../data/Real3D/train.json'},
+                 'type': 'custom',
+                 'workers': 1},
+ 'cls_training': False,
+ 'criterion': [{'kwargs': {'weight': 1.0},
+                'name': 'FeatureMSELoss',
+                'type': 'FeatureMSELoss'}],
+ 'dataset': {'batch_size': 1,
+             'data_dir': '/data/lxw/datasets/real3D_down',
+             'task_num': [3, 3, 3, 3],
+             'test': {'meta_file': '../../data/Real3D/1/test'},
+             'train': {'meta_file': '../../data/Real3D/1/train'},
+             'type': 'custom',
+             'workers': 1},
+ 'evaluator': {'eval_dir': './result_ewc_v2_3_3_3_3/smoke',
+               'key_metric': 'mean_obj-AUROC_auc',
+               'metrics': {'auc': [{'name': 'std'},
+                                   {'kwargs': {'avgpool_size': [16, 16]},
+                                    'name': 'max'},
+                                   {'name': 'pixel'}]},
+               'save_dir': 'result_ewc_v2_3_3_3_3/'},
+ 'exp_path': '.',
+ 'frozen_layers': ['backbone'],
+ 'log_path': './log_ewc_v2/smoke',
+ 'net': [{'frozen': True,
+          'kwargs': {'checkpoint_path': '../../pretrain_ckp/modelnet_8k.pth',
+                     'data_dir': '/data/lxw/datasets/real3D_down',
+                     'group_size': 128,
+                     'num_group': 8192,
+                     'outlayers': [1, 2, 3, 4],
+                     'pretrained': True},
+          'name': 'backbone',
+          'type': 'models.backbones.pointmae'},
+         {'kwargs': {'activation': 'relu',
+                     'cls_num': 12,
+                     'dim_feedforward': 1024,
+                     'dropout': 0.1,
+                     'feature_jitter': {'prob': 1.0, 'scale': 20.0},
+                     'feature_size': 4096,
+                     'hidden_dim': 256,
+                     'initializer': {'method': 'xavier_uniform'},
+                     'inplanes': 384,
+                     'k': 7,
+                     'mask_ratio': 0.4,
+                     'neighbor_mask': False,
+                     'nhead': 8,
+                     'normalize_before': False,
+                     'num_decoder_layers': 4,
+                     'num_encoder_layers': 4},
+          'name': 'reconstruction',
+          'prev': 'backbone',
+          'type': 'models.reconstructions.UniAD'}],
+ 'port': 15542,
+ 'random_seed': 42,
+ 'save_path': './checkpoints_ewc_v2_3_3_3_3/smoke',
+ 'saver': {'always_save': False,
+           'auto_resume': False,
+           'load_path': '',
+           'log_dir': 'log_ewc_v2/',
+           'save_dir': 'checkpoints_ewc_v2_3_3_3_3/'},
+ 'trainer': {'adversarial_epsilon': 0.1,
+             'adversarial_steps': 5,
+             'adversarial_xi': 1e-06,
+             'checkpoint_freq_epoch': 10,
+             'clip_max_norm': 0.1,
+             'ewc_gamma': 1.0,
+             'ewc_lambda': 1000.0,
+             'kl_loss_weight': 0.01,
+             'lr_scheduler': {'kwargs': {'gamma': 0.1, 'step_size': 800},
+                              'type': 'StepLR'},
+             'max_epoch': 500,
+             'optimizer': {'kwargs': {'betas': [0.9, 0.999],
+                                      'lr': 0.0001,
+                                      'weight_decay': 0.0001},
+                           'type': 'AdamW'},
+             'print_freq_step': 1,
+             'tb_freq_step': 1,
+             'use_kl_loss': True,
+             'val_freq_epoch': 100},
+ 'version': 'v1.0.0'}
+[2026-10-21 22:04:23,120][train_val_ewc_v2.py][line: 238][    INFO] layers: ['backbone', 'reconstruction']
+[2026-10-21 22:04:23,121][train_val_ewc_v2.py][line: 239][    INFO] active layers: ['reconstruction']
+[2026-10-21 22:04:23,146][custom_dataset.py][line:  28][    INFO] building CustomDataset from: ../../data/Real3D/1/train_3_3_3_3.json
+[2026-10-21 22:04:23,173][custom_dataset.py][line:  28][    INFO] building CustomDataset from: ../../data/Real3D/1/test_3_3_3_3.json
+[2026-10-21 22:04:23,223][train_val_ewc_v2.py][line: 293][    INFO] EWC v2 run: smoke=True lambda=1000.0 signature=e3730c532505919607f11670ed401bc43ac5a10324bf331437ecdd824462e0a1
+[2026-10-21 22:04:23,223][train_val_ewc_v2.py][line: 294][ WARNING] Repository comparison: original RPP/teacher/optimizer behavior is retained; RPP gradient issue is not repaired here
+[2026-10-21 22:04:23,224][train_val_ewc_v2.py][line: 321][    INFO] Training on Task 1: 12 samples, 12 batches, start_epoch=0/1
+Traceback (most recent call last):
+  File "../../tools/train_val_ewc_v2.py", line 795, in <module>
+    main()
+  File "../../tools/train_val_ewc_v2.py", line 340, in main
+    train_one_epoch(train_loader, model, optimizer, lr_scheduler, epoch,
+  File "../../tools/train_val_ewc_v2.py", line 587, in train_one_epoch
+    loss_kl = get_adversarial_kl_loss(model, input, outputs, config)
+  File "../../tools/train_val_ewc_v2.py", line 125, in get_adversarial_kl_loss
+    perturbed_outputs = perturbed_model(input_data)
+  File "/data/lxw/ENTER/envs/CL3AD/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1190, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/data/lxw/ENTER/envs/CL3AD/lib/python3.8/site-packages/torch/nn/parallel/distributed.py", line 1040, in forward
+    output = self._run_ddp_forward(*inputs, **kwargs)
+  File "/data/lxw/ENTER/envs/CL3AD/lib/python3.8/site-packages/torch/nn/parallel/distributed.py", line 1000, in _run_ddp_forward
+    return module_to_run(*inputs[0], **kwargs[0])
+  File "/data/lxw/ENTER/envs/CL3AD/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1190, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/data/lxw/C3DAD/models/model_helper.py", line 49, in forward
+    output = submodule(input)
+  File "/data/lxw/ENTER/envs/CL3AD/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1190, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/data/lxw/C3DAD/models/backbones/pointmae/pointmae.py", line 636, in forward
+    xyz_features, center, ori_idx, center_idx = self.xyz_backbone(xyz_input)
+  File "/data/lxw/ENTER/envs/CL3AD/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1190, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/data/lxw/C3DAD/models/backbones/pointmae/pointmae.py", line 484, in forward
+    group_input_tokens = self.encoder(neighborhood)  # B G N
+  File "/data/lxw/ENTER/envs/CL3AD/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1190, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/data/lxw/C3DAD/models/backbones/pointmae/pointmae.py", line 171, in forward
+    feature = self.second_conv(feature)
+  File "/data/lxw/ENTER/envs/CL3AD/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1190, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/data/lxw/ENTER/envs/CL3AD/lib/python3.8/site-packages/torch/nn/modules/container.py", line 204, in forward
+    input = module(input)
+  File "/data/lxw/ENTER/envs/CL3AD/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1190, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/data/lxw/ENTER/envs/CL3AD/lib/python3.8/site-packages/torch/nn/modules/batchnorm.py", line 171, in forward
+    return F.batch_norm(
+  File "/data/lxw/ENTER/envs/CL3AD/lib/python3.8/site-packages/torch/nn/functional.py", line 2450, in batch_norm
+    return torch.batch_norm(
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.00 GiB (GPU 0; 23.52 GiB total capacity; 7.78 GiB already allocated; 1.29 GiB free; 10.96 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 301006) of binary: /data/lxw/ENTER/envs/CL3AD/bin/python
+Traceback (most recent call last):
+  File "/data/lxw/ENTER/envs/CL3AD/lib/python3.8/runpy.py", line 194, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/data/lxw/ENTER/envs/CL3AD/lib/python3.8/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/data/lxw/ENTER/envs/CL3AD/lib/python3.8/site-packages/torch/distributed/run.py", line 766, in <module>
+    main()
+  File "/data/lxw/ENTER/envs/CL3AD/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 346, in wrapper
+    return f(*args, **kwargs)
+  File "/data/lxw/ENTER/envs/CL3AD/lib/python3.8/site-packages/torch/distributed/run.py", line 762, in main
+    run(args)
+  File "/data/lxw/ENTER/envs/CL3AD/lib/python3.8/site-packages/torch/distributed/run.py", line 753, in run
+    elastic_launch(
+  File "/data/lxw/ENTER/envs/CL3AD/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 132, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/data/lxw/ENTER/envs/CL3AD/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 246, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+../../tools/train_val_ewc_v2.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-10-21_22:04:42
+  host      : swiftlab
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 301006)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

@@ -1,0 +1,24 @@
+# Architecture-only configuration. Use check_masked_latent.py, not legacy trainers.
+net:
+  - name: backbone
+    type: models.backbones.pointmae_standard.FrozenStandardPointMAE
+    frozen: true
+    kwargs:
+      checkpoint_path: pretrain_ckp/modelnet_8k.pth
+      group_size: 128
+      num_group: 8192
+      feature_layers: [11]
+      query_chunk: 256
+      center_input: true
+  - name: reconstruction
+    type: models.reconstructions.masked_latent.MaskedLatentReconstructor
+    prev: backbone
+    kwargs:
+      inplanes: 384
+      hidden_dim: 256
+      nhead: 8
+      num_latents: 128
+      latent_depth: 2
+      decoder_depth: 2
+      feedforward_dim: 1024
+      folds: 4

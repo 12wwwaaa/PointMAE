@@ -1,0 +1,264 @@
+{
+  "units": "fractions in [0,1]; multiply by 100 for percentage points",
+  "task_classes": [
+    [
+      "fish",
+      "seahorse",
+      "toffees"
+    ],
+    [
+      "car",
+      "chicken",
+      "gemstone"
+    ],
+    [
+      "candybar",
+      "duck",
+      "starfish"
+    ],
+    [
+      "airplane",
+      "diamond",
+      "shell"
+    ]
+  ],
+  "fixed_last": {
+    "selection": "last",
+    "epochs": [
+      500,
+      500,
+      500,
+      500
+    ],
+    "metrics": {
+      "obj-AUROC": {
+        "stage_by_original_task": [
+          [
+            0.7888000000000001,
+            null,
+            null,
+            null
+          ],
+          [
+            0.7672,
+            0.5625827160493828,
+            null,
+            null
+          ],
+          [
+            0.7874666666666666,
+            0.6211967711301044,
+            0.7208,
+            null
+          ],
+          [
+            0.7639999999999999,
+            0.6026668566001899,
+            0.6584,
+            0.7146967948717949
+          ]
+        ],
+        "seen_class_macro_mean": [
+          0.7888000000000001,
+          0.6648913580246912,
+          0.7098211459322571,
+          0.6849409128679963
+        ],
+        "final_forgetting_max_previous_minus_final": 0.03524330484330488,
+        "backward_transfer_final_minus_diagonal": -0.01570528648306435
+      },
+      "pixel-AUROC": {
+        "stage_by_original_task": [
+          [
+            0.8355183893847715,
+            null,
+            null,
+            null
+          ],
+          [
+            0.6390710449592455,
+            0.43395626682463323,
+            null,
+            null
+          ],
+          [
+            0.6697280502843723,
+            0.4872154266826227,
+            0.560463572564101,
+            null
+          ],
+          [
+            0.6422157762279528,
+            0.4434452210886377,
+            0.4930416450257897,
+            0.6920006556770844
+          ]
+        ],
+        "seen_class_macro_mean": [
+          0.8355183893847715,
+          0.5365136558919393,
+          0.5724690165103653,
+          0.5676758245048661
+        ],
+        "final_forgetting_max_previous_minus_final": 0.10149824876303833,
+        "backward_transfer_final_minus_diagonal": -0.08374519547704184
+      },
+      "cls-ACC": {
+        "stage_by_original_task": [
+          [
+            0.0,
+            null,
+            null,
+            null
+          ],
+          [
+            0.0033333333333333335,
+            0.01,
+            null,
+            null
+          ],
+          [
+            0.01,
+            0.09999999999999999,
+            0.09333333333333334,
+            null
+          ],
+          [
+            0.0,
+            0.0,
+            0.19999999999999998,
+            0.0
+          ]
+        ],
+        "seen_class_macro_mean": [
+          0.0,
+          0.006666666666666667,
+          0.06777777777777778,
+          0.049999999999999996
+        ],
+        "final_forgetting_max_previous_minus_final": 0.0011111111111111137,
+        "backward_transfer_final_minus_diagonal": 0.032222222222222215
+      }
+    }
+  },
+  "test_selected_best_by_object_auroc_diagnostic": {
+    "selection": "best",
+    "epochs": [
+      300,
+      500,
+      300,
+      400
+    ],
+    "metrics": {
+      "obj-AUROC": {
+        "stage_by_original_task": [
+          [
+            0.7977333333333334,
+            null,
+            null,
+            null
+          ],
+          [
+            0.7672,
+            0.5625827160493828,
+            null,
+            null
+          ],
+          [
+            0.7944,
+            0.6258763532763533,
+            0.7234666666666666,
+            null
+          ],
+          [
+            0.7595999999999999,
+            0.6290066476733144,
+            0.6490666666666667,
+            0.7383130341880343
+          ]
+        ],
+        "seen_class_macro_mean": [
+          0.7977333333333334,
+          0.6648913580246912,
+          0.7145810066476732,
+          0.6939965871320037
+        ],
+        "final_forgetting_max_previous_minus_final": 0.03646767964545742,
+        "backward_transfer_final_minus_diagonal": -0.015369800569800604
+      },
+      "pixel-AUROC": {
+        "stage_by_original_task": [
+          [
+            0.825048008047312,
+            null,
+            null,
+            null
+          ],
+          [
+            0.6390710449592455,
+            0.43395626682463323,
+            null,
+            null
+          ],
+          [
+            0.6731058263757544,
+            0.4800144501325602,
+            0.5448255359755674,
+            null
+          ],
+          [
+            0.6451893789128438,
+            0.4492751310211924,
+            0.4833272662188373,
+            0.7012377208330873
+          ]
+        ],
+        "seen_class_macro_mean": [
+          0.825048008047312,
+          0.5365136558919393,
+          0.5659819374946272,
+          0.5697573742464902
+        ],
+        "final_forgetting_max_previous_minus_final": 0.09069873933418872,
+        "backward_transfer_final_minus_diagonal": -0.07534601156487973
+      },
+      "cls-ACC": {
+        "stage_by_original_task": [
+          [
+            0.0,
+            null,
+            null,
+            null
+          ],
+          [
+            0.0033333333333333335,
+            0.01,
+            null,
+            null
+          ],
+          [
+            0.01,
+            0.08666666666666667,
+            0.10666666666666667,
+            null
+          ],
+          [
+            0.0,
+            0.0,
+            0.22,
+            0.0
+          ]
+        ],
+        "seen_class_macro_mean": [
+          0.0,
+          0.006666666666666667,
+          0.06777777777777777,
+          0.055
+        ],
+        "final_forgetting_max_previous_minus_final": -0.005555555555555554,
+        "backward_transfer_final_minus_diagonal": 0.034444444444444444
+      }
+    }
+  },
+  "warning": "cls-ACC is diagnostic; the AD run does not train its separate classification head"
+}

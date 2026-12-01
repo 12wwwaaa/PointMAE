@@ -15,8 +15,15 @@
 
 ## 目录
 
+- [models/](models/) 和 [tools/](tools/) 保存模型、训练入口、评估脚本及诊断工具。
+- [experiments/](experiments/) 保存 EWC、状态更新诊断和 Point-MAE 实验的配置与运行记录。
+- [data/Real3D/1/](data/Real3D/1/) 保存实验使用的类别划分和样本清单。
 - [docs/](docs/) 记录实验协议、点级指标、消融与下一轮配准对照。
 - [results/](results/) 保存顺序重建的阶段 × 任务指标 CSV，数值以 0 到 1 的比例记录。
+
+## 交接与复现
+
+先按交接指南安装环境、恢复数据和权重，再选择对应的实验入口。当前仓库是进行中的研究快照。 [交接指南](docs/handoff.md)
 
 ## 相关工作
 

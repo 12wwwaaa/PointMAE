@@ -1,0 +1,63 @@
+{
+  "status": "complete",
+  "diagnostic_only": true,
+  "uses_test_labels_only_for_reporting": true,
+  "changed_factor": "evaluation fold assignment only; task-1 decoder weights fixed",
+  "baseline_checkpoint_sha256": "15efe7f4c6c9689ea4bc4a6fb9543506c331c9a836993ba52e7b2522345dba96",
+  "baseline_protocol_id": "a60e0a4e605d950a3d228884de48d41875b83e7dd35849fb85aff8703c37a6f4",
+  "clouds": 300,
+  "max_abs_change_in_point_score": 0.02402210235595703,
+  "evaluation_does_not_advance_global_rng": true,
+  "per_class": {
+    "fish": {
+      "baseline_index_folds": {
+        "obj-AUROC": 0.7436,
+        "pixel-AUROC": 0.6239412758199512,
+        "clouds": 100
+      },
+      "geometry_hashed_random_folds": {
+        "obj-AUROC": 0.744,
+        "pixel-AUROC": 0.6239445823797901,
+        "clouds": 100
+      }
+    },
+    "seahorse": {
+      "baseline_index_folds": {
+        "obj-AUROC": 0.6444,
+        "pixel-AUROC": 0.48601921308467816,
+        "clouds": 100
+      },
+      "geometry_hashed_random_folds": {
+        "obj-AUROC": 0.6444,
+        "pixel-AUROC": 0.4860224858297691,
+        "clouds": 100
+      }
+    },
+    "toffees": {
+      "baseline_index_folds": {
+        "obj-AUROC": 0.7464000000000002,
+        "pixel-AUROC": 0.6580726318488784,
+        "clouds": 100
+      },
+      "geometry_hashed_random_folds": {
+        "obj-AUROC": 0.7464000000000002,
+        "pixel-AUROC": 0.6580929758483706,
+        "clouds": 100
+      }
+    }
+  },
+  "mean": {
+    "baseline_index_folds": {
+      "obj-AUROC": 0.7114666666666668,
+      "pixel-AUROC": 0.5893443735845025
+    },
+    "geometry_hashed_random_folds": {
+      "obj-AUROC": 0.7116000000000001,
+      "pixel-AUROC": 0.5893533480193099
+    }
+  },
+  "delta_percentage_points": {
+    "obj-AUROC": 0.013333333333331865,
+    "pixel-AUROC": 0.0008974434807407228
+  }
+}

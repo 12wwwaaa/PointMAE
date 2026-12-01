@@ -1,0 +1,484 @@
+{
+  "git_commit": "6a4fde5f7fbefc313619fbf2179a2390220dd874",
+  "python": "3.8.20 (default, Oct  3 2024, 15:24:27) \n[GCC 11.2.0]",
+  "torch": "1.13.0+cu117",
+  "cuda": "11.7",
+  "tasks": [
+    {
+      "task": 1,
+      "train_classes": [
+        "fish",
+        "seahorse",
+        "toffees"
+      ],
+      "test_classes": [
+        "fish",
+        "seahorse",
+        "toffees"
+      ],
+      "samples": {
+        "train": 12,
+        "test": 300
+      }
+    },
+    {
+      "task": 2,
+      "train_classes": [
+        "car",
+        "chicken",
+        "gemstone"
+      ],
+      "test_classes": [
+        "car",
+        "chicken",
+        "fish",
+        "gemstone",
+        "seahorse",
+        "toffees"
+      ],
+      "samples": {
+        "train": 12,
+        "test": 606
+      }
+    },
+    {
+      "task": 3,
+      "train_classes": [
+        "candybar",
+        "duck",
+        "starfish"
+      ],
+      "test_classes": [
+        "candybar",
+        "car",
+        "chicken",
+        "duck",
+        "fish",
+        "gemstone",
+        "seahorse",
+        "starfish",
+        "toffees"
+      ],
+      "samples": {
+        "train": 12,
+        "test": 906
+      }
+    },
+    {
+      "task": 4,
+      "train_classes": [
+        "airplane",
+        "diamond",
+        "shell"
+      ],
+      "test_classes": [
+        "airplane",
+        "candybar",
+        "car",
+        "chicken",
+        "diamond",
+        "duck",
+        "fish",
+        "gemstone",
+        "seahorse",
+        "shell",
+        "starfish",
+        "toffees"
+      ],
+      "samples": {
+        "train": 12,
+        "test": 1206
+      }
+    }
+  ],
+  "source_sha256": {
+    "datasets/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "datasets/base_dataset.py": "d970336534e35339a57c22aeb8825499a1bcd4c785f2a4a735c49a4e56e38e59",
+    "datasets/cifar_dataset.py": "904e1fdb7cb5e4f8d71dd2b104ab9c6fb5474edbafabbf3b4c62aa175ce74760",
+    "datasets/custom_dataset.py": "f5eb7ad20a012ce276e14e58c2c92a3092444d04871294ea2da177108b45c86d",
+    "datasets/data_builder.py": "a45ed7316f3135d67aab0663d68f9c380a69d6b811c04c7aaadfec8c90a754e7",
+    "datasets/metrics.py": "b103ed0bf60a1a4c6493f0ac70cf8aee7ff778575b92f1ddd9a84536ce67df97",
+    "datasets/transforms.py": "67abbadaf2d19a93bebbd324b20cc20c794afb595164a743654600115bcd99c0",
+    "downsample_pcd.py": "8401d6b42a25ae663512066adbbd91df9aaaa95faefbfec79e9774a20339a23c",
+    "models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/backbones/__init__.py": "f5c69dd80d500f7eb21a9558922daea9101d7128199b64d418e1743d4a5c2ee3",
+    "models/backbones/pointmae/__init__.py": "048e9a632b5773806eaa1ad475edf322db5a2fde926be67e167f3c0d0ac58cba",
+    "models/backbones/pointmae/pointmae.py": "e936c2520e03ae4532d14511b058adab24c1e1911dbefaf24822aa1672abcce2",
+    "models/initializer.py": "8186739d69bfe76f05421282c72e9569fb7d98220c0b5487c25e67dccc36ff0c",
+    "models/model_helper.py": "113ce72eee3029fb74c648ab7b023f9ddfd76c09e6f02b76805db37c85ef0ee4",
+    "models/reconstructions/__init__.py": "5c351401e7c6c62b8b54c2af9b875e4828ef22d998ccf8555b8474dd73a21e39",
+    "models/reconstructions/uniad.py": "b26848ba76b5c7f38195e074feac77656c51b85884b3629ff9d09ce85c9ea140",
+    "tools/train_val.py": "e61139f6a7b06565f105d0d172d7722829de51e96f3a05f2d2690bad38283cf5",
+    "utils/ConstrainedSGD.py": "ed505d76f4f6868ce380039fab66c2a40652b42dea140d3e81f9754498cd0319",
+    "utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "utils/criterion_helper.py": "2da6a4486d536f21fd22a2ed48ac02ad3df9d5f0e1545a1db2261085a5403a9f",
+    "utils/dist_helper.py": "0690c9f68127bfd251f58dac5c53de8ec54a7d2918acbef9f7dc5b499fb10de2",
+    "utils/eval_helper.py": "94f1b3fabd8a0b9e64d0206b423943c3344c083b98de3530674b2b845f31d79e",
+    "utils/lr_helper.py": "ff063e96a7d99d7252f0c9d7ba70b70114b64939e2e47eeb927a88204a40d094",
+    "utils/misc_helper.py": "e303388139b094614fd803d104af529494e5f7ac690f77dcddf765443e576be4",
+    "utils/optimizer_helper.py": "2879eb4439a073d869a02646fdd9aa0241beacb3dffccbb57017e8cd1591eddc",
+    "utils/vis_helper.py": "127fcff050d6cde59b55f5e9b55de6052fd5d5987c9e675fe46386118366a0d4",
+    "tools/train_val_ewc_v2.py": "587f0252a238b2db788c180c81cd0ec4b4380ab2d590544857015bf7209bc364",
+    "tools/ewc_utils_v2.py": "f1c72fd15f01f0caca84ce8905af4bbc8a0b979b84303eb5f8d58a5cfa34bea8"
+  },
+  "dataset_json_sha256": {
+    "data/Real3D/1/train_3_3_3_3_1.json": "a7fe0aeccc838038a59ca7759c0d27c43a491afdf21cd8be4ed1c446f50cc717",
+    "data/Real3D/1/test_3_3_3_3_1.json": "cb98ed20ac5fa42071a6313f02d3fd9c969967de8549e076a8f989d0df4a09ac",
+    "data/Real3D/1/train_3_3_3_3_2.json": "6f30ebf1a4d98cfc6c4800f5fc93f9a171457122e4e7a1ccb39bfabd25f47a93",
+    "data/Real3D/1/test_3_3_3_3_2.json": "0e968ee8ee0757f4cc4801886bb2a9c523397871a4f80371cc4d470f6656485c",
+    "data/Real3D/1/train_3_3_3_3_3.json": "86ecec7e834f621f8393918dc36195a822fe7b3eb6eb0debf8915d077225dd4c",
+    "data/Real3D/1/test_3_3_3_3_3.json": "13c4a1b8c517e0b22c536e2affc76fed31bf1ec7c9d74dd46974b82f7396b0ee",
+    "data/Real3D/1/train_3_3_3_3_4.json": "7a6d264caced3df684c9ecf8a96fed0a53708cf591984a033d7cece3f6a5a047",
+    "data/Real3D/1/test_3_3_3_3_4.json": "c810e48be56477612306e1c6846624d77f193cb62f94795ab52a1a0b214621c4"
+  },
+  "pretrained_sha256": "e8158ff52954566535af15003f88e005b5d842c751e015f063f5746602ce7f4e",
+  "gpu": 0,
+  "config": {
+    "version": "v1.0.0",
+    "random_seed": 42,
+    "reproduce": true,
+    "port": 15542,
+    "dataset": {
+      "type": "custom",
+      "data_dir": "/data/lxw/datasets/real3D_down",
+      "task_num": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "train": {
+        "meta_file": "../../data/Real3D/1/train"
+      },
+      "test": {
+        "meta_file": "../../data/Real3D/1/test"
+      },
+      "batch_size": 1,
+      "workers": 1
+    },
+    "AD_training": true,
+    "cls_training": false,
+    "cls_dataset": {
+      "type": "custom",
+      "data_dir": "/data/lxw/datasets/real3D_down",
+      "train": {
+        "meta_file": "../../data/Real3D/train.json"
+      },
+      "test": {
+        "meta_file": "../../data/Real3D/test.json"
+      },
+      "batch_size": 1,
+      "workers": 1
+    },
+    "criterion": [
+      {
+        "name": "FeatureMSELoss",
+        "type": "FeatureMSELoss",
+        "kwargs": {
+          "weight": 1.0
+        }
+      }
+    ],
+    "cls_criterion": [
+      {
+        "name": "CLSEntropyLoss",
+        "type": "CLSEntropyLoss",
+        "kwargs": {
+          "weight": 1.0
+        }
+      }
+    ],
+    "trainer": {
+      "max_epoch": 500,
+      "clip_max_norm": 0.1,
+      "val_freq_epoch": 100,
+      "print_freq_step": 1,
+      "tb_freq_step": 1,
+      "adversarial_epsilon": 0.1,
+      "adversarial_xi": 1e-06,
+      "adversarial_steps": 5,
+      "ewc_lambda": 1000.0,
+      "ewc_gamma": 1.0,
+      "checkpoint_freq_epoch": 10,
+      "kl_loss_weight": 0.01,
+      "use_kl_loss": true,
+      "lr_scheduler": {
+        "type": "StepLR",
+        "kwargs": {
+          "step_size": 800,
+          "gamma": 0.1
+        }
+      },
+      "optimizer": {
+        "type": "AdamW",
+        "kwargs": {
+          "lr": 0.0001,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "weight_decay": 0.0001
+        }
+      }
+    },
+    "saver": {
+      "auto_resume": false,
+      "always_save": false,
+      "load_path": "",
+      "save_dir": "checkpoints_ewc_v2_3_3_3_3/",
+      "log_dir": "log_ewc_v2/"
+    },
+    "evaluator": {
+      "save_dir": "result_ewc_v2_3_3_3_3/",
+      "key_metric": "mean_obj-AUROC_auc",
+      "metrics": {
+        "auc": [
+          {
+            "name": "std"
+          },
+          {
+            "name": "max",
+            "kwargs": {
+              "avgpool_size": [
+                16,
+                16
+              ]
+            }
+          },
+          {
+            "name": "pixel"
+          }
+        ]
+      }
+    },
+    "frozen_layers": [
+      "backbone"
+    ],
+    "net": [
+      {
+        "name": "backbone",
+        "type": "models.backbones.pointmae",
+        "frozen": true,
+        "kwargs": {
+          "pretrained": true,
+          "outlayers": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "checkpoint_path": "../../pretrain_ckp/modelnet_8k.pth",
+          "group_size": 128,
+          "num_group": 8192,
+          "data_dir": "/data/lxw/datasets/real3D_down"
+        }
+      },
+      {
+        "name": "reconstruction",
+        "prev": "backbone",
+        "type": "models.reconstructions.UniAD",
+        "kwargs": {
+          "inplanes": 384,
+          "feature_size": 4096,
+          "hidden_dim": 256,
+          "nhead": 8,
+          "num_encoder_layers": 4,
+          "num_decoder_layers": 4,
+          "dim_feedforward": 1024,
+          "dropout": 0.1,
+          "cls_num": 12,
+          "activation": "relu",
+          "k": 7,
+          "mask_ratio": 0.4,
+          "normalize_before": false,
+          "feature_jitter": {
+            "scale": 20.0,
+            "prob": 1.0
+          },
+          "neighbor_mask": false,
+          "initializer": {
+            "method": "xavier_uniform"
+          }
+        }
+      }
+    ]
+  },
+  "control_config": {
+    "version": "v1.0.0",
+    "random_seed": 42,
+    "reproduce": true,
+    "port": 15542,
+    "dataset": {
+      "type": "custom",
+      "data_dir": "/data/lxw/datasets/real3D_down",
+      "task_num": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "train": {
+        "meta_file": "../../data/Real3D/1/train"
+      },
+      "test": {
+        "meta_file": "../../data/Real3D/1/test"
+      },
+      "batch_size": 1,
+      "workers": 1
+    },
+    "AD_training": true,
+    "cls_training": false,
+    "cls_dataset": {
+      "type": "custom",
+      "data_dir": "/data/lxw/datasets/real3D_down",
+      "train": {
+        "meta_file": "../../data/Real3D/train.json"
+      },
+      "test": {
+        "meta_file": "../../data/Real3D/test.json"
+      },
+      "batch_size": 1,
+      "workers": 1
+    },
+    "criterion": [
+      {
+        "name": "FeatureMSELoss",
+        "type": "FeatureMSELoss",
+        "kwargs": {
+          "weight": 1.0
+        }
+      }
+    ],
+    "cls_criterion": [
+      {
+        "name": "CLSEntropyLoss",
+        "type": "CLSEntropyLoss",
+        "kwargs": {
+          "weight": 1.0
+        }
+      }
+    ],
+    "trainer": {
+      "max_epoch": 500,
+      "clip_max_norm": 0.1,
+      "val_freq_epoch": 100,
+      "print_freq_step": 1,
+      "tb_freq_step": 1,
+      "adversarial_epsilon": 0.1,
+      "adversarial_xi": 1e-06,
+      "adversarial_steps": 5,
+      "ewc_lambda": 0.0,
+      "ewc_gamma": 1.0,
+      "checkpoint_freq_epoch": 10,
+      "kl_loss_weight": 0.01,
+      "use_kl_loss": true,
+      "lr_scheduler": {
+        "type": "StepLR",
+        "kwargs": {
+          "step_size": 800,
+          "gamma": 0.1
+        }
+      },
+      "optimizer": {
+        "type": "AdamW",
+        "kwargs": {
+          "lr": 0.0001,
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "weight_decay": 0.0001
+        }
+      }
+    },
+    "saver": {
+      "auto_resume": false,
+      "always_save": false,
+      "load_path": "",
+      "save_dir": "checkpoints_ewc_v2_3_3_3_3_control/",
+      "log_dir": "log_ewc_v2_control/"
+    },
+    "evaluator": {
+      "save_dir": "result_ewc_v2_3_3_3_3_control/",
+      "key_metric": "mean_obj-AUROC_auc",
+      "metrics": {
+        "auc": [
+          {
+            "name": "std"
+          },
+          {
+            "name": "max",
+            "kwargs": {
+              "avgpool_size": [
+                16,
+                16
+              ]
+            }
+          },
+          {
+            "name": "pixel"
+          }
+        ]
+      }
+    },
+    "frozen_layers": [
+      "backbone"
+    ],
+    "net": [
+      {
+        "name": "backbone",
+        "type": "models.backbones.pointmae",
+        "frozen": true,
+        "kwargs": {
+          "pretrained": true,
+          "outlayers": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "checkpoint_path": "../../pretrain_ckp/modelnet_8k.pth",
+          "group_size": 128,
+          "num_group": 8192,
+          "data_dir": "/data/lxw/datasets/real3D_down"
+        }
+      },
+      {
+        "name": "reconstruction",
+        "prev": "backbone",
+        "type": "models.reconstructions.UniAD",
+        "kwargs": {
+          "inplanes": 384,
+          "feature_size": 4096,
+          "hidden_dim": 256,
+          "nhead": 8,
+          "num_encoder_layers": 4,
+          "num_decoder_layers": 4,
+          "dim_feedforward": 1024,
+          "dropout": 0.1,
+          "cls_num": 12,
+          "activation": "relu",
+          "k": 7,
+          "mask_ratio": 0.4,
+          "normalize_before": false,
+          "feature_jitter": {
+            "scale": 20.0,
+            "prob": 1.0
+          },
+          "neighbor_mask": false,
+          "initializer": {
+            "method": "xavier_uniform"
+          }
+        }
+      }
+    ]
+  },
+  "comparison": "same v2 pipeline: lambda 0 versus 1000; source implementation control, not certified paper reproduction",
+  "known_limitations": [
+    "Repository RPP final loss is detached; retained in both arms",
+    "Lazy KAA checkpoint buffers restored in both arms",
+    "Reconstruction-gradient-square proxy is not exact likelihood Fisher",
+    "Single seed and category order; no statistical improvement claim",
+    "Report fixed last checkpoints and test-selected best separately"
+  ]
+}

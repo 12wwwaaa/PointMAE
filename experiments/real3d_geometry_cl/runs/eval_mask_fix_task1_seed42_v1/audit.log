@@ -1,0 +1,29 @@
+Evaluated 20/300 clouds
+Evaluated 40/300 clouds
+Evaluated 60/300 clouds
+Evaluated 80/300 clouds
+Evaluated 100/300 clouds
+Evaluated 120/300 clouds
+Evaluated 140/300 clouds
+Evaluated 160/300 clouds
+Evaluated 180/300 clouds
+Evaluated 200/300 clouds
+Evaluated 220/300 clouds
+Evaluated 240/300 clouds
+Evaluated 260/300 clouds
+Evaluated 280/300 clouds
+Evaluated 300/300 clouds
+{
+  "baseline_index_folds": {
+    "obj-AUROC": 0.7114666666666668,
+    "pixel-AUROC": 0.5893443735845025
+  },
+  "geometry_hashed_random_folds": {
+    "obj-AUROC": 0.7116000000000001,
+    "pixel-AUROC": 0.5893533480193099
+  }
+}
+{
+  "obj-AUROC": 0.013333333333331865,
+  "pixel-AUROC": 0.0008974434807407228
+}

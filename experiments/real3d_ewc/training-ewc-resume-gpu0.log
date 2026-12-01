@@ -1,0 +1,63 @@
+/data/lxw/ENTER/lib/python3.13/site-packages/torch/distributed/launch.py:207: FutureWarning: The module torch.distributed.launch is deprecated
+and will be removed in future. Use torchrun.
+Note that --use-env is set by default in torchrun.
+If your script expects `--local-rank` argument to be set, please
+change it to read from `os.environ['LOCAL_RANK']` instead. See 
+https://pytorch.org/docs/stable/distributed.html#launch-utility for 
+further instructions
+
+  main()
+Traceback (most recent call last):
+  File "/data/lxw/C3DAD/experiments/real3d_ewc/../../tools/train_val_ewc.py", line 15, in <module>
+    from datasets.data_builder import build_dataloader
+  File "/data/lxw/C3DAD/datasets/data_builder.py", line 4, in <module>
+    from datasets.custom_dataset import build_custom_dataloader
+  File "/data/lxw/C3DAD/datasets/custom_dataset.py", line 5, in <module>
+    import open3d as o3d
+ModuleNotFoundError: No module named 'open3d'
+E1018 17:30:39.698000 1868803 site-packages/torch/distributed/elastic/multiprocessing/api.py:986] failed (exitcode: 1) local_rank: 0 (pid: 1869044) of binary: /data/lxw/ENTER/bin/python
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/data/lxw/ENTER/lib/python3.13/site-packages/torch/distributed/launch.py", line 207, in <module>
+    main()
+    ~~~~^^
+  File "/data/lxw/ENTER/lib/python3.13/warnings.py", line 637, in wrapper
+    return arg(*args, **kwargs)
+  File "/data/lxw/ENTER/lib/python3.13/site-packages/torch/distributed/launch.py", line 203, in main
+    launch(args)
+    ~~~~~~^^^^^^
+  File "/data/lxw/ENTER/lib/python3.13/site-packages/torch/distributed/launch.py", line 188, in launch
+    run(args)
+    ~~~^^^^^^
+  File "/data/lxw/ENTER/lib/python3.13/site-packages/torch/distributed/run.py", line 981, in run
+    elastic_launch(
+    ~~~~~~~~~~~~~~~
+        config=config,
+        ~~~~~~~~~~~~~~
+        entrypoint=cmd,
+        ~~~~~~~~~~~~~~~
+    )(*cmd_args)
+    ~^^^^^^^^^^^
+  File "/data/lxw/ENTER/lib/python3.13/site-packages/torch/distributed/launcher/api.py", line 170, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/data/lxw/ENTER/lib/python3.13/site-packages/torch/distributed/launcher/api.py", line 317, in launch_agent
+    raise ChildFailedError(
+    ...<2 lines>...
+    )
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+../../tools/train_val_ewc.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2026-10-18_17:30:39
+  host      : swiftlab
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 1869044)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

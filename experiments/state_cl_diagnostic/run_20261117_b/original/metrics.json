@@ -1,0 +1,32 @@
+{
+  "branch": "original",
+  "task": 2,
+  "steps": 100,
+  "all_seen_classes": true,
+  "metrics": {
+    "fish_pixel-AUROC_auc": 0.7242054675903309,
+    "fish_obj-AUROC_auc": 0.776,
+    "fish_cls-ACC_auc": 0.01,
+    "seahorse_pixel-AUROC_auc": 0.4940783765219687,
+    "seahorse_obj-AUROC_auc": 0.6384000000000001,
+    "seahorse_cls-ACC_auc": 0.0,
+    "toffees_pixel-AUROC_auc": 0.6974761437305913,
+    "toffees_obj-AUROC_auc": 0.8428000000000001,
+    "toffees_cls-ACC_auc": 0.0,
+    "gemstone_pixel-AUROC_auc": 0.3246794905281426,
+    "gemstone_obj-AUROC_auc": 0.4552,
+    "gemstone_cls-ACC_auc": 0.02,
+    "car_pixel-AUROC_auc": 0.48693656200791297,
+    "car_obj-AUROC_auc": 0.5955999999999999,
+    "car_cls-ACC_auc": 0.0,
+    "chicken_pixel-AUROC_auc": 0.5717600301384153,
+    "chicken_obj-AUROC_auc": 0.6855413105413105,
+    "chicken_cls-ACC_auc": 0.0,
+    "mean_obj-AUROC_auc": 0.6655902184235517,
+    "mean_pixel-AUROC_auc": 0.5498560117528937,
+    "mean_cls-ACC_auc": 0.005
+  },
+  "checkpoint_sha256": "957058c4dfb998873563eed9f46fa2b955c0e033db89aa2b09a3de93a0e86f51",
+  "evaluation_rng": "common prepared RNG restored before loader construction",
+  "warning": "Short diagnostic on public test set; do not use repeated test feedback to tune"
+}

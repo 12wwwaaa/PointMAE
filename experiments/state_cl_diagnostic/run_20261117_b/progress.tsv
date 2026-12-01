@@ -1,0 +1,11 @@
+branch	steps	old_output_mse	old_obj_auc	new_obj_auc	all_obj_auc	all_point_auc
+original	100	0.04671365	pending	pending	pending	pending
+ewc	100	0.04663224	pending	pending	pending	pending
+freeze_s	100	0.04672928	pending	pending	pending	pending
+write_only	100	1.955064e-08	pending	pending	pending	pending
+small_beta	100	0.04673008	pending	pending	pending	pending
+response	100	0.04632212	pending	pending	pending	pending
+write_ewc	100	0.04664653	pending	pending	pending	pending
+verification.json: available
+protocol.json: available
+Short mechanism study only; test feedback must not be used for repeated tuning.

@@ -1,0 +1,79 @@
+{
+  "observed_utc": "2026-10-22T14:08:16.277138+00:00",
+  "arm": "control_lambda0",
+  "gpu": 0,
+  "current_task": 2,
+  "latest_epoch_iteration": [
+    "17",
+    "193"
+  ],
+  "latest_log_lines": [
+    "[2026-10-22 22:08:10,469][train_val_ewc_v2.py][line: 650][    INFO] Task 2 Epoch 17 batch 1 EWC penalty=0 EWC_grad=0 task_grad=0",
+    "[2026-10-22 22:08:10,477][train_val_ewc_v2.py][line: 668][    INFO] Epoch: [17/500]\tIter: [193/6000]\tTime 12.96 (12.96)\tData 0.13 (0.13)\tLoss 0.11309 (0.11309)\tLoss_KL 3.20719 (3.20719)\tLR 1.00000\t"
+  ],
+  "checkpoint": {
+    "task_id": 2,
+    "epoch": 10,
+    "phase": "training",
+    "total_epoch": 510,
+    "optimizer_type": "ConstrainedSGD",
+    "smoke": false
+  },
+  "checkpoint_required_fields_present": true,
+  "ewc_tasks": 1,
+  "source_hash_mismatches": [],
+  "evaluation_records": [
+    {
+      "task": 1,
+      "epoch": 100,
+      "smoke": false,
+      "means": {
+        "mean_obj-AUROC_auc": 0.7856000000000001,
+        "mean_pixel-AUROC_auc": 0.8034277832132793,
+        "mean_cls-ACC_auc": 0.0
+      }
+    },
+    {
+      "task": 1,
+      "epoch": 200,
+      "smoke": false,
+      "means": {
+        "mean_obj-AUROC_auc": 0.7962666666666666,
+        "mean_pixel-AUROC_auc": 0.8148318117012247,
+        "mean_cls-ACC_auc": 0.0
+      }
+    },
+    {
+      "task": 1,
+      "epoch": 300,
+      "smoke": false,
+      "means": {
+        "mean_obj-AUROC_auc": 0.7990666666666666,
+        "mean_pixel-AUROC_auc": 0.8304669988641251,
+        "mean_cls-ACC_auc": 0.0
+      }
+    },
+    {
+      "task": 1,
+      "epoch": 400,
+      "smoke": false,
+      "means": {
+        "mean_obj-AUROC_auc": 0.8041333333333333,
+        "mean_pixel-AUROC_auc": 0.8290263660347718,
+        "mean_cls-ACC_auc": 0.0
+      }
+    },
+    {
+      "task": 1,
+      "epoch": 500,
+      "smoke": false,
+      "means": {
+        "mean_obj-AUROC_auc": 0.7981333333333334,
+        "mean_pixel-AUROC_auc": 0.8367166906410907,
+        "mean_cls-ACC_auc": 0.0
+      }
+    }
+  ],
+  "error_lines": [],
+  "next_arm": "EWC_lambda1000_after_control_completes"
+}

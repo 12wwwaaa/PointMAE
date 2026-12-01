@@ -1,0 +1,39 @@
+{
+  "stage": 1,
+  "per_class": {
+    "fish": {
+      "obj-AUROC": 0.744,
+      "pixel-AUROC": 0.6239445823797901,
+      "test_clouds": 100
+    },
+    "seahorse": {
+      "obj-AUROC": 0.6444,
+      "pixel-AUROC": 0.4860224858297691,
+      "test_clouds": 100
+    },
+    "toffees": {
+      "obj-AUROC": 0.7464000000000002,
+      "pixel-AUROC": 0.6580929758483706,
+      "test_clouds": 100
+    }
+  },
+  "mean": {
+    "obj-AUROC": 0.7116000000000001,
+    "pixel-AUROC": 0.5893533480193099
+  },
+  "by_task": {
+    "1": {
+      "obj-AUROC": 0.7116000000000001,
+      "pixel-AUROC": 0.5893533480193099
+    }
+  },
+  "new": {
+    "obj-AUROC": 0.7116000000000001,
+    "pixel-AUROC": 0.5893533480193099
+  },
+  "old": null,
+  "epoch": 500,
+  "global_step": 6000,
+  "checkpoint": "experiments/real3d_geometry_cl/runs/sequential_seed42_v2/task_1_last.pth.tar",
+  "protocol_id": "790b6a37ab7b52d1832305d0d401fd7d1c6e0bbbf6259dec0266514b6e3b4e89"
+}

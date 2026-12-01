@@ -1,0 +1,42 @@
+method: sequential
+seed: 42
+output_dir: experiments/real3d_geometry_cl/runs/sequential_seed42_v1
+cache_dir: experiments/real3d_geometry_cl/train_feature_cache
+dataset:
+  data_dir: /data/lxw/datasets/real3D_down
+  task_num: [3, 3, 3, 3]
+  train_prefix: data/Real3D/1/train
+  test_prefix: data/Real3D/1/test
+trainer:
+  max_epoch: 500
+  clip_max_norm: 0.1
+  checkpoint_freq_epoch: 10
+  optimizer:
+    lr: 0.0001
+    betas: [0.9, 0.999]
+    weight_decay: 0.0001
+evaluation:
+  smooth_kernel: 511
+net:
+  - name: backbone
+    type: models.backbones.pointmae_standard.FrozenStandardPointMAE
+    frozen: true
+    kwargs:
+      checkpoint_path: pretrain_ckp/modelnet_8k.pth
+      group_size: 128
+      num_group: 8192
+      feature_layers: [11]
+      query_chunk: 256
+      center_input: true
+  - name: reconstruction
+    type: models.reconstructions.masked_latent.MaskedLatentReconstructor
+    prev: backbone
+    kwargs:
+      inplanes: 384
+      hidden_dim: 256
+      nhead: 8
+      num_latents: 128
+      latent_depth: 2
+      decoder_depth: 2
+      feedforward_dim: 1024
+      folds: 4

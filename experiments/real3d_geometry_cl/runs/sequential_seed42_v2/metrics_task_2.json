@@ -1,0 +1,61 @@
+{
+  "stage": 2,
+  "per_class": {
+    "car": {
+      "obj-AUROC": 0.6332,
+      "pixel-AUROC": 0.5131470560711011,
+      "test_clouds": 100
+    },
+    "chicken": {
+      "obj-AUROC": 0.6267806267806267,
+      "pixel-AUROC": 0.6005404170434718,
+      "test_clouds": 106
+    },
+    "fish": {
+      "obj-AUROC": 0.7148,
+      "pixel-AUROC": 0.7052406286216242,
+      "test_clouds": 100
+    },
+    "gemstone": {
+      "obj-AUROC": 0.5568,
+      "pixel-AUROC": 0.5064959394462125,
+      "test_clouds": 100
+    },
+    "seahorse": {
+      "obj-AUROC": 0.6536,
+      "pixel-AUROC": 0.5222394371834854,
+      "test_clouds": 100
+    },
+    "toffees": {
+      "obj-AUROC": 0.8168,
+      "pixel-AUROC": 0.5208547420005104,
+      "test_clouds": 100
+    }
+  },
+  "mean": {
+    "obj-AUROC": 0.6669967711301044,
+    "pixel-AUROC": 0.5614197033944008
+  },
+  "by_task": {
+    "1": {
+      "obj-AUROC": 0.7284,
+      "pixel-AUROC": 0.58277826926854
+    },
+    "2": {
+      "obj-AUROC": 0.6055935422602089,
+      "pixel-AUROC": 0.5400611375202619
+    }
+  },
+  "new": {
+    "obj-AUROC": 0.6055935422602089,
+    "pixel-AUROC": 0.5400611375202619
+  },
+  "old": {
+    "obj-AUROC": 0.7284,
+    "pixel-AUROC": 0.58277826926854
+  },
+  "epoch": 500,
+  "global_step": 12000,
+  "checkpoint": "experiments/real3d_geometry_cl/runs/sequential_seed42_v2/task_2_last.pth.tar",
+  "protocol_id": "790b6a37ab7b52d1832305d0d401fd7d1c6e0bbbf6259dec0266514b6e3b4e89"
+}

@@ -1,0 +1,166 @@
+{
+  "config": {
+    "method": "sequential",
+    "seed": 42,
+    "output_dir": "experiments/real3d_geometry_cl/runs/sequential_seed42_v2",
+    "cache_dir": "experiments/real3d_geometry_cl/train_feature_cache",
+    "dataset": {
+      "data_dir": "/data/lxw/datasets/real3D_down",
+      "task_num": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "train_prefix": "data/Real3D/1/train",
+      "test_prefix": "data/Real3D/1/test"
+    },
+    "trainer": {
+      "max_epoch": 500,
+      "clip_max_norm": 0.1,
+      "checkpoint_freq_epoch": 10,
+      "optimizer": {
+        "lr": 0.0001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0.0001
+      }
+    },
+    "evaluation": {
+      "smooth_kernel": 511
+    },
+    "net": [
+      {
+        "name": "backbone",
+        "type": "models.backbones.pointmae_standard.FrozenStandardPointMAE",
+        "frozen": true,
+        "kwargs": {
+          "checkpoint_path": "pretrain_ckp/modelnet_8k.pth",
+          "group_size": 128,
+          "num_group": 8192,
+          "feature_layers": [
+            11
+          ],
+          "query_chunk": 256,
+          "center_input": true
+        }
+      },
+      {
+        "name": "reconstruction",
+        "type": "models.reconstructions.masked_latent.MaskedLatentReconstructor",
+        "prev": "backbone",
+        "kwargs": {
+          "inplanes": 384,
+          "hidden_dim": 256,
+          "nhead": 8,
+          "num_latents": 128,
+          "latent_depth": 2,
+          "decoder_depth": 2,
+          "feedforward_dim": 1024,
+          "folds": 4,
+          "eval_mask_mode": "geometry_hash"
+        }
+      }
+    ]
+  },
+  "seed": 42,
+  "epochs": 500,
+  "fit": [
+    {
+      "filename": "fish/train/147_template.pcd",
+      "label": 0,
+      "label_name": "good",
+      "clsname": "fish"
+    },
+    {
+      "filename": "fish/train/176_template.pcd",
+      "label": 0,
+      "label_name": "good",
+      "clsname": "fish"
+    },
+    {
+      "filename": "fish/train/47_template.pcd",
+      "label": 0,
+      "label_name": "good",
+      "clsname": "fish"
+    },
+    {
+      "filename": "seahorse/train/112_template.pcd",
+      "label": 0,
+      "label_name": "good",
+      "clsname": "seahorse"
+    },
+    {
+      "filename": "seahorse/train/173_template.pcd",
+      "label": 0,
+      "label_name": "good",
+      "clsname": "seahorse"
+    },
+    {
+      "filename": "seahorse/train/52_template.pcd",
+      "label": 0,
+      "label_name": "good",
+      "clsname": "seahorse"
+    },
+    {
+      "filename": "toffees/train/117_template.pcd",
+      "label": 0,
+      "label_name": "good",
+      "clsname": "toffees"
+    },
+    {
+      "filename": "toffees/train/177_template.pcd",
+      "label": 0,
+      "label_name": "good",
+      "clsname": "toffees"
+    },
+    {
+      "filename": "toffees/train/216_template.pcd",
+      "label": 0,
+      "label_name": "good",
+      "clsname": "toffees"
+    }
+  ],
+  "development": [
+    {
+      "filename": "fish/train/94_template.pcd",
+      "label": 0,
+      "label_name": "good",
+      "clsname": "fish"
+    },
+    {
+      "filename": "seahorse/train/81_template.pcd",
+      "label": 0,
+      "label_name": "good",
+      "clsname": "seahorse"
+    },
+    {
+      "filename": "toffees/train/251_template.pcd",
+      "label": 0,
+      "label_name": "good",
+      "clsname": "toffees"
+    }
+  ],
+  "train_meta_sha256": "a7fe0aeccc838038a59ca7759c0d27c43a491afdf21cd8be4ed1c446f50cc717",
+  "test_meta_sha256": "cb98ed20ac5fa42071a6313f02d3fd9c969967de8549e076a8f989d0df4a09ac",
+  "backbone_checkpoint_sha256": "e8158ff52954566535af15003f88e005b5d842c751e015f063f5746602ce7f4e",
+  "source_sha256": {
+    "tools/run_geometry_point_ranking_pilot.py": "ba96d3eb070241878a534bb51517c6b19e24df14585569062bbe158184266a66",
+    "tools/geometry_cl_utils.py": "a286e35eb84a5a8b9431c88143a13dd626e5c8559e2018fb2e4178cb1e9bc87b",
+    "models/backbones/pointmae_standard.py": "110204c88fd8630fb6a6a8e7a649ac4d09aa2518220ea4ad33fbc7979ed6479d",
+    "models/reconstructions/masked_latent.py": "660f0c49960b572bd2e30e31d54628d36fb9f72f4a43167e4361478415b53a9e"
+  },
+  "deformation": {
+    "radius_quantile": 0.03,
+    "amplitude_over_radius": 0.2,
+    "train_variants_per_cloud": 2,
+    "dev_variants_per_cloud": 4
+  },
+  "margin": 1.0,
+  "margin_weight": 0.01,
+  "bank_per_cloud": 2048,
+  "penalty_mode": "point_ranking",
+  "real_test": true
+}

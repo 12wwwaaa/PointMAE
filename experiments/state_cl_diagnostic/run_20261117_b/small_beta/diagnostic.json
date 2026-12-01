@@ -1,0 +1,6 @@
+{
+  "branch": "small_beta",
+  "steps": 100,
+  "old_normal_output_mse": 0.046730075031518936,
+  "claim": "mechanism diagnostic only; no benchmark conclusion from 100 steps"
+}

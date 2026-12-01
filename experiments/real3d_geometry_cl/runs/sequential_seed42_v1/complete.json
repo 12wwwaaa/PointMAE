@@ -1,0 +1,284 @@
+{
+  "protocol_id": "a60e0a4e605d950a3d228884de48d41875b83e7dd35849fb85aff8703c37a6f4",
+  "history": [
+    {
+      "stage": 1,
+      "per_class": {
+        "fish": {
+          "obj-AUROC": 0.7436,
+          "pixel-AUROC": 0.6239412758199512,
+          "test_clouds": 100
+        },
+        "seahorse": {
+          "obj-AUROC": 0.6444,
+          "pixel-AUROC": 0.48601921308467816,
+          "test_clouds": 100
+        },
+        "toffees": {
+          "obj-AUROC": 0.7464000000000002,
+          "pixel-AUROC": 0.6580726318488784,
+          "test_clouds": 100
+        }
+      },
+      "mean": {
+        "obj-AUROC": 0.7114666666666668,
+        "pixel-AUROC": 0.5893443735845025
+      },
+      "by_task": {
+        "1": {
+          "obj-AUROC": 0.7114666666666668,
+          "pixel-AUROC": 0.5893443735845025
+        }
+      },
+      "new": {
+        "obj-AUROC": 0.7114666666666668,
+        "pixel-AUROC": 0.5893443735845025
+      },
+      "old": null,
+      "epoch": 500,
+      "global_step": 6000,
+      "checkpoint": "experiments/real3d_geometry_cl/runs/sequential_seed42_v1/task_1_last.pth.tar",
+      "protocol_id": "a60e0a4e605d950a3d228884de48d41875b83e7dd35849fb85aff8703c37a6f4"
+    },
+    {
+      "stage": 2,
+      "per_class": {
+        "car": {
+          "obj-AUROC": 0.6328,
+          "pixel-AUROC": 0.5131397191137766,
+          "test_clouds": 100
+        },
+        "chicken": {
+          "obj-AUROC": 0.627136752136752,
+          "pixel-AUROC": 0.6004960020413603,
+          "test_clouds": 106
+        },
+        "fish": {
+          "obj-AUROC": 0.7132,
+          "pixel-AUROC": 0.7051440278283001,
+          "test_clouds": 100
+        },
+        "gemstone": {
+          "obj-AUROC": 0.5572,
+          "pixel-AUROC": 0.5060203811412903,
+          "test_clouds": 100
+        },
+        "seahorse": {
+          "obj-AUROC": 0.6539999999999999,
+          "pixel-AUROC": 0.522262857066598,
+          "test_clouds": 100
+        },
+        "toffees": {
+          "obj-AUROC": 0.8176,
+          "pixel-AUROC": 0.5207731093016137,
+          "test_clouds": 100
+        }
+      },
+      "mean": {
+        "obj-AUROC": 0.6669894586894586,
+        "pixel-AUROC": 0.5613060160821565
+      },
+      "by_task": {
+        "1": {
+          "obj-AUROC": 0.7282666666666667,
+          "pixel-AUROC": 0.5827266647321706
+        },
+        "2": {
+          "obj-AUROC": 0.6057122507122507,
+          "pixel-AUROC": 0.5398853674321424
+        }
+      },
+      "new": {
+        "obj-AUROC": 0.6057122507122507,
+        "pixel-AUROC": 0.5398853674321424
+      },
+      "old": {
+        "obj-AUROC": 0.7282666666666667,
+        "pixel-AUROC": 0.5827266647321706
+      },
+      "epoch": 500,
+      "global_step": 12000,
+      "checkpoint": "experiments/real3d_geometry_cl/runs/sequential_seed42_v1/task_2_last.pth.tar",
+      "protocol_id": "a60e0a4e605d950a3d228884de48d41875b83e7dd35849fb85aff8703c37a6f4"
+    },
+    {
+      "stage": 3,
+      "per_class": {
+        "candybar": {
+          "obj-AUROC": 0.5204,
+          "pixel-AUROC": 0.5439895765940671,
+          "test_clouds": 100
+        },
+        "car": {
+          "obj-AUROC": 0.6172,
+          "pixel-AUROC": 0.5057358108387793,
+          "test_clouds": 100
+        },
+        "chicken": {
+          "obj-AUROC": 0.6688034188034188,
+          "pixel-AUROC": 0.5976441438512786,
+          "test_clouds": 106
+        },
+        "duck": {
+          "obj-AUROC": 0.6588,
+          "pixel-AUROC": 0.5396409344798356,
+          "test_clouds": 100
+        },
+        "fish": {
+          "obj-AUROC": 0.6632,
+          "pixel-AUROC": 0.5674085406414693,
+          "test_clouds": 100
+        },
+        "gemstone": {
+          "obj-AUROC": 0.45919999999999994,
+          "pixel-AUROC": 0.4176311558701198,
+          "test_clouds": 100
+        },
+        "seahorse": {
+          "obj-AUROC": 0.6196,
+          "pixel-AUROC": 0.5334651178652062,
+          "test_clouds": 100
+        },
+        "starfish": {
+          "obj-AUROC": 0.7884,
+          "pixel-AUROC": 0.5532909787726604,
+          "test_clouds": 100
+        },
+        "toffees": {
+          "obj-AUROC": 0.6856,
+          "pixel-AUROC": 0.6309927515682257,
+          "test_clouds": 100
+        }
+      },
+      "mean": {
+        "obj-AUROC": 0.631244824311491,
+        "pixel-AUROC": 0.5433110011646269
+      },
+      "by_task": {
+        "1": {
+          "obj-AUROC": 0.6561333333333333,
+          "pixel-AUROC": 0.5772888033583004
+        },
+        "2": {
+          "obj-AUROC": 0.5817344729344729,
+          "pixel-AUROC": 0.5070037035200593
+        },
+        "3": {
+          "obj-AUROC": 0.6558666666666667,
+          "pixel-AUROC": 0.5456404966155209
+        }
+      },
+      "new": {
+        "obj-AUROC": 0.6558666666666667,
+        "pixel-AUROC": 0.5456404966155209
+      },
+      "old": {
+        "obj-AUROC": 0.6189339031339031,
+        "pixel-AUROC": 0.5421462534391798
+      },
+      "epoch": 500,
+      "global_step": 18000,
+      "checkpoint": "experiments/real3d_geometry_cl/runs/sequential_seed42_v1/task_3_last.pth.tar",
+      "protocol_id": "a60e0a4e605d950a3d228884de48d41875b83e7dd35849fb85aff8703c37a6f4"
+    },
+    {
+      "stage": 4,
+      "per_class": {
+        "airplane": {
+          "obj-AUROC": 0.6836,
+          "pixel-AUROC": 0.46589845105304595,
+          "test_clouds": 100
+        },
+        "candybar": {
+          "obj-AUROC": 0.634,
+          "pixel-AUROC": 0.6071215485634809,
+          "test_clouds": 100
+        },
+        "car": {
+          "obj-AUROC": 0.6488,
+          "pixel-AUROC": 0.5688909939877205,
+          "test_clouds": 100
+        },
+        "chicken": {
+          "obj-AUROC": 0.6235754985754985,
+          "pixel-AUROC": 0.6060457532261285,
+          "test_clouds": 106
+        },
+        "diamond": {
+          "obj-AUROC": 0.5852,
+          "pixel-AUROC": 0.5295965362935192,
+          "test_clouds": 100
+        },
+        "duck": {
+          "obj-AUROC": 0.45599999999999996,
+          "pixel-AUROC": 0.4274292760385178,
+          "test_clouds": 100
+        },
+        "fish": {
+          "obj-AUROC": 0.714,
+          "pixel-AUROC": 0.6808947766612582,
+          "test_clouds": 100
+        },
+        "gemstone": {
+          "obj-AUROC": 0.5364,
+          "pixel-AUROC": 0.38149424632989626,
+          "test_clouds": 100
+        },
+        "seahorse": {
+          "obj-AUROC": 0.5892,
+          "pixel-AUROC": 0.5040826587362582,
+          "test_clouds": 100
+        },
+        "shell": {
+          "obj-AUROC": 0.7744391025641025,
+          "pixel-AUROC": 0.6796393309182388,
+          "test_clouds": 100
+        },
+        "starfish": {
+          "obj-AUROC": 0.8324,
+          "pixel-AUROC": 0.5605116797746409,
+          "test_clouds": 100
+        },
+        "toffees": {
+          "obj-AUROC": 0.7816,
+          "pixel-AUROC": 0.5679240383903432,
+          "test_clouds": 100
+        }
+      },
+      "mean": {
+        "obj-AUROC": 0.6549345500949667,
+        "pixel-AUROC": 0.548294107497754
+      },
+      "by_task": {
+        "1": {
+          "obj-AUROC": 0.6949333333333333,
+          "pixel-AUROC": 0.5843004912626198
+        },
+        "2": {
+          "obj-AUROC": 0.6029251661918328,
+          "pixel-AUROC": 0.5188103311812484
+        },
+        "3": {
+          "obj-AUROC": 0.6407999999999999,
+          "pixel-AUROC": 0.5316875014588799
+        },
+        "4": {
+          "obj-AUROC": 0.6810797008547009,
+          "pixel-AUROC": 0.558378106088268
+        }
+      },
+      "new": {
+        "obj-AUROC": 0.6810797008547009,
+        "pixel-AUROC": 0.558378106088268
+      },
+      "old": {
+        "obj-AUROC": 0.646219499841722,
+        "pixel-AUROC": 0.5449327746342495
+      },
+      "epoch": 500,
+      "global_step": 24000,
+      "checkpoint": "experiments/real3d_geometry_cl/runs/sequential_seed42_v1/task_4_last.pth.tar",
+      "protocol_id": "a60e0a4e605d950a3d228884de48d41875b83e7dd35849fb85aff8703c37a6f4"
+    }
+  ]
+}

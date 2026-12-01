@@ -1,0 +1,1952 @@
+{
+  "static": {
+    "reconstruction.pos_embed.0.weight": {
+      "numel": 384,
+      "nonzero": 384,
+      "max": 6.7404136643745e-05,
+      "sum": 0.0035132989287376404
+    },
+    "reconstruction.pos_embed.0.bias": {
+      "numel": 128,
+      "nonzero": 128,
+      "max": 3.283233809270314e-06,
+      "sum": 7.66713492339477e-05
+    },
+    "reconstruction.pos_embed.2.weight": {
+      "numel": 32768,
+      "nonzero": 32768,
+      "max": 5.097444045532029e-06,
+      "sum": 0.0045425426214933395
+    },
+    "reconstruction.pos_embed.2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.0467733722616686e-06,
+      "sum": 0.00013266102178022265
+    },
+    "reconstruction.transformer.decoder.layers.0.self_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.self_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.multihead_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.multihead_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.linear1.weight": {
+      "numel": 262144,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.linear1.bias": {
+      "numel": 1024,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.linear2.weight": {
+      "numel": 262144,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.linear2.bias": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.norm1.weight": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.norm1.bias": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.norm2.weight": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.norm2.bias": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.norm3.weight": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.norm3.bias": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.1.self_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.1.self_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.1.multihead_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.1.multihead_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.1.linear1.weight": {
+      "numel": 262144,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.1.linear1.bias": {
+      "numel": 1024,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.1.linear2.weight": {
+      "numel": 262144,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.1.linear2.bias": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.1.norm1.weight": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.1.norm1.bias": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.1.norm2.weight": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.1.norm2.bias": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.1.norm3.weight": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.1.norm3.bias": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.2.self_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.2.self_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.2.multihead_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.2.multihead_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.2.linear1.weight": {
+      "numel": 262144,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.2.linear1.bias": {
+      "numel": 1024,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.2.linear2.weight": {
+      "numel": 262144,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.2.linear2.bias": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.2.norm1.weight": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.2.norm1.bias": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.2.norm2.weight": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.2.norm2.bias": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.2.norm3.weight": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.2.norm3.bias": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.3.self_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 9.196387401599893e-11,
+      "sum": 3.94300002426462e-07
+    },
+    "reconstruction.transformer.decoder.layers.3.self_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 3.617200289296463e-11,
+      "sum": 8.507363702392468e-09
+    },
+    "reconstruction.transformer.decoder.layers.3.multihead_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 3.8527567247648165e-10,
+      "sum": 2.829297500284156e-06
+    },
+    "reconstruction.transformer.decoder.layers.3.multihead_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 2.5335386566460727e-11,
+      "sum": 5.426433524746699e-09
+    },
+    "reconstruction.transformer.decoder.layers.3.linear1.weight": {
+      "numel": 262144,
+      "nonzero": 260608,
+      "max": 2.1913920136285014e-06,
+      "sum": 0.00475942762568593
+    },
+    "reconstruction.transformer.decoder.layers.3.linear1.bias": {
+      "numel": 1024,
+      "nonzero": 1018,
+      "max": 7.113196716090897e-07,
+      "sum": 2.44780931097921e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.linear2.weight": {
+      "numel": 262144,
+      "nonzero": 260608,
+      "max": 7.134137725017808e-09,
+      "sum": 2.4488268536515534e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.linear2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 2.925008573129162e-07,
+      "sum": 1.2684383364103269e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.norm1.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.090001996497449e-07,
+      "sum": 1.502113627793733e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.norm1.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 6.791703981434694e-07,
+      "sum": 3.073202242376283e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.norm2.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.3412911193408945e-07,
+      "sum": 1.5253590390784666e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.norm2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 6.601678137485578e-07,
+      "sum": 3.06674228340853e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.norm3.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.3361027129121794e-07,
+      "sum": 6.307832791208057e-06
+    },
+    "reconstruction.transformer.decoder.layers.3.norm3.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.110827719865483e-07,
+      "sum": 1.2754427189065609e-05
+    },
+    "reconstruction.transformer.decoder.norm.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.3490992500919674e-07,
+      "sum": 6.748204214090947e-06
+    },
+    "reconstruction.transformer.decoder.norm.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.3439937396906316e-07,
+      "sum": 1.332612464466365e-05
+    },
+    "reconstruction.output_proj.weight": {
+      "numel": 98304,
+      "nonzero": 98304,
+      "max": 6.733889676979743e-07,
+      "sum": 0.0007478748448193073
+    },
+    "reconstruction.output_proj.bias": {
+      "numel": 384,
+      "nonzero": 384,
+      "max": 1.8331347462208214e-07,
+      "sum": 4.049074050271884e-06
+    }
+  },
+  "write_same": {
+    "reconstruction.pos_embed.0.weight": {
+      "numel": 384,
+      "nonzero": 384,
+      "max": 6.7396744270809e-05,
+      "sum": 0.0035123026464134455
+    },
+    "reconstruction.pos_embed.0.bias": {
+      "numel": 128,
+      "nonzero": 128,
+      "max": 3.2812026802275795e-06,
+      "sum": 7.663991709705442e-05
+    },
+    "reconstruction.pos_embed.2.weight": {
+      "numel": 32768,
+      "nonzero": 32768,
+      "max": 5.088892066851258e-06,
+      "sum": 0.004540869500488043
+    },
+    "reconstruction.pos_embed.2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.043596734642051e-06,
+      "sum": 0.0001325268531218171
+    },
+    "reconstruction.transformer.encoder.layers.0.self_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 2.0167413931249828e-28,
+      "sum": 1.5617848480042961e-24
+    },
+    "reconstruction.transformer.encoder.layers.0.self_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 2.36553669496199e-29,
+      "sum": 4.50965509830411e-27
+    },
+    "reconstruction.transformer.encoder.layers.0.self_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 8.595326156622569e-20,
+      "sum": 4.918234339552235e-16
+    },
+    "reconstruction.transformer.encoder.layers.0.self_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 8.157184257348429e-21,
+      "sum": 1.4168437568369664e-18
+    },
+    "reconstruction.transformer.encoder.layers.0.linear1.weight": {
+      "numel": 262144,
+      "nonzero": 260096,
+      "max": 2.215525634859713e-14,
+      "sum": 5.800194699534522e-11
+    },
+    "reconstruction.transformer.encoder.layers.0.linear1.bias": {
+      "numel": 1024,
+      "nonzero": 1016,
+      "max": 3.143405971105305e-15,
+      "sum": 2.2767874282951517e-13
+    },
+    "reconstruction.transformer.encoder.layers.0.linear2.weight": {
+      "numel": 262144,
+      "nonzero": 260096,
+      "max": 3.7439788004882055e-14,
+      "sum": 3.949415794402e-11
+    },
+    "reconstruction.transformer.encoder.layers.0.linear2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 6.722251675119785e-15,
+      "sum": 1.217622736578855e-13
+    },
+    "reconstruction.transformer.encoder.layers.0.norm1.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 4.359613188574356e-14,
+      "sum": 5.473112197826313e-13
+    },
+    "reconstruction.transformer.encoder.layers.0.norm1.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.5968957994588924e-14,
+      "sum": 5.510854359652706e-13
+    },
+    "reconstruction.transformer.encoder.layers.0.norm2.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.968490678078659e-14,
+      "sum": 1.4288899653335657e-13
+    },
+    "reconstruction.transformer.encoder.layers.0.norm2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 9.214495350550952e-15,
+      "sum": 1.7981217914370823e-13
+    },
+    "reconstruction.transformer.encoder.layers.1.self_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 4.734103569857575e-30,
+      "sum": 9.030697835183393e-27
+    },
+    "reconstruction.transformer.encoder.layers.1.self_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 2.015010834837968e-34,
+      "sum": 2.990319507905678e-32
+    },
+    "reconstruction.transformer.encoder.layers.1.self_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 1.1019380638075707e-21,
+      "sum": 5.783665040944246e-18
+    },
+    "reconstruction.transformer.encoder.layers.1.self_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 1.2440780761797177e-22,
+      "sum": 1.8179439460566593e-20
+    },
+    "reconstruction.transformer.encoder.layers.1.linear1.weight": {
+      "numel": 262144,
+      "nonzero": 259840,
+      "max": 7.548081354825237e-14,
+      "sum": 2.721973167696401e-11
+    },
+    "reconstruction.transformer.encoder.layers.1.linear1.bias": {
+      "numel": 1024,
+      "nonzero": 1015,
+      "max": 9.248178462731467e-15,
+      "sum": 1.019543743050258e-13
+    },
+    "reconstruction.transformer.encoder.layers.1.linear2.weight": {
+      "numel": 262144,
+      "nonzero": 259840,
+      "max": 7.049164041112582e-15,
+      "sum": 1.4856853594591435e-11
+    },
+    "reconstruction.transformer.encoder.layers.1.linear2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.2276220028728394e-15,
+      "sum": 4.275156549843166e-14
+    },
+    "reconstruction.transformer.encoder.layers.1.norm1.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.8678784105378987e-14,
+      "sum": 1.4245932721240057e-13
+    },
+    "reconstruction.transformer.encoder.layers.1.norm1.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 9.081543365084023e-15,
+      "sum": 1.7957605346306804e-13
+    },
+    "reconstruction.transformer.encoder.layers.1.norm2.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.710500246764453e-15,
+      "sum": 6.358219614872873e-14
+    },
+    "reconstruction.transformer.encoder.layers.1.norm2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.930112589326456e-15,
+      "sum": 6.936148161905409e-14
+    },
+    "reconstruction.transformer.encoder.layers.2.self_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 3.1959892610382595e-29,
+      "sum": 1.0516024928398988e-25
+    },
+    "reconstruction.transformer.encoder.layers.2.self_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 4.627160861279158e-34,
+      "sum": 6.628295260812157e-32
+    },
+    "reconstruction.transformer.encoder.layers.2.self_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 3.584537505194178e-22,
+      "sum": 1.6262517667351252e-18
+    },
+    "reconstruction.transformer.encoder.layers.2.self_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 1.971875215102616e-23,
+      "sum": 4.282873832128918e-21
+    },
+    "reconstruction.transformer.encoder.layers.2.linear1.weight": {
+      "numel": 262144,
+      "nonzero": 260096,
+      "max": 9.893206588153236e-14,
+      "sum": 2.3781868835337505e-11
+    },
+    "reconstruction.transformer.encoder.layers.2.linear1.bias": {
+      "numel": 1024,
+      "nonzero": 1016,
+      "max": 1.0193338482859284e-14,
+      "sum": 8.721765443111401e-14
+    },
+    "reconstruction.transformer.encoder.layers.2.linear2.weight": {
+      "numel": 262144,
+      "nonzero": 260096,
+      "max": 7.176530691325317e-15,
+      "sum": 9.636451359096299e-12
+    },
+    "reconstruction.transformer.encoder.layers.2.linear2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.307157549587071e-15,
+      "sum": 2.5019588045229954e-14
+    },
+    "reconstruction.transformer.encoder.layers.2.norm1.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.7435857772006795e-15,
+      "sum": 6.371842615170153e-14
+    },
+    "reconstruction.transformer.encoder.layers.2.norm1.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.884831478515662e-15,
+      "sum": 6.934333478519211e-14
+    },
+    "reconstruction.transformer.encoder.layers.2.norm2.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.886389602877124e-15,
+      "sum": 7.66286177306813e-14
+    },
+    "reconstruction.transformer.encoder.layers.2.norm2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 2.119730020173514e-15,
+      "sum": 5.961037734389038e-14
+    },
+    "reconstruction.transformer.encoder.layers.3.self_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 3.078327006710216e-32,
+      "sum": 2.3486896227734628e-28
+    },
+    "reconstruction.transformer.encoder.layers.3.self_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 2.047064820910465e-33,
+      "sum": 3.850444828674952e-31
+    },
+    "reconstruction.transformer.encoder.layers.3.self_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 3.0660774185727763e-22,
+      "sum": 1.759411922129371e-18
+    },
+    "reconstruction.transformer.encoder.layers.3.self_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 2.797971301683146e-23,
+      "sum": 5.322454877381243e-21
+    },
+    "reconstruction.transformer.encoder.layers.3.linear1.weight": {
+      "numel": 262144,
+      "nonzero": 261376,
+      "max": 5.743572934965857e-13,
+      "sum": 4.0954441227203375e-11
+    },
+    "reconstruction.transformer.encoder.layers.3.linear1.bias": {
+      "numel": 1024,
+      "nonzero": 1021,
+      "max": 6.830603113293018e-14,
+      "sum": 1.4507491074341322e-13
+    },
+    "reconstruction.transformer.encoder.layers.3.linear2.weight": {
+      "numel": 262144,
+      "nonzero": 261376,
+      "max": 5.500933079682175e-15,
+      "sum": 6.334816352038253e-12
+    },
+    "reconstruction.transformer.encoder.layers.3.linear2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 9.985048713615817e-17,
+      "sum": 2.655611343484578e-15
+    },
+    "reconstruction.transformer.encoder.layers.3.norm1.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.688072931903527e-15,
+      "sum": 7.612963400958558e-14
+    },
+    "reconstruction.transformer.encoder.layers.3.norm1.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.9933167055429142e-15,
+      "sum": 6.028864067047016e-14
+    },
+    "reconstruction.transformer.encoder.layers.3.norm2.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 5.6746718191417675e-15,
+      "sum": 6.541815700256137e-14
+    },
+    "reconstruction.transformer.encoder.layers.3.norm2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 9.802147830524012e-17,
+      "sum": 5.231668505530085e-15
+    },
+    "reconstruction.transformer.decoder.layers.0.self_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.self_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.self_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.self_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.multihead_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.multihead_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.multihead_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.multihead_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.linear1.weight": {
+      "numel": 262144,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.linear1.bias": {
+      "numel": 1024,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.linear2.weight": {
+      "numel": 262144,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.linear2.bias": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.norm1.weight": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.norm1.bias": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.norm2.weight": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.norm2.bias": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.norm3.weight": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.norm3.bias": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.1.self_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 135425,
+      "max": 1.3452465257518244e-43,
+      "sum": 3.846045804139823e-40
+    },
+    "reconstruction.transformer.decoder.layers.1.self_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 463,
+      "max": 5.605193857299268e-45,
+      "sum": 7.538985738067516e-43
+    },
+    "reconstruction.transformer.decoder.layers.1.self_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 9.415672800648616e-37,
+      "sum": 5.8207449681346464e-33
+    },
+    "reconstruction.transformer.decoder.layers.1.self_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 2.5263310036703227e-36,
+      "sum": 3.2193750514099625e-34
+    },
+    "reconstruction.transformer.decoder.layers.1.multihead_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.1.multihead_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.1.multihead_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 501997,
+      "max": 6.4459729358941585e-43,
+      "sum": 8.296971899494703e-39
+    },
+    "reconstruction.transformer.decoder.layers.1.multihead_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2020,
+      "max": 1.317220556465328e-43,
+      "sum": 2.829361729318238e-41
+    },
+    "reconstruction.transformer.decoder.layers.1.linear1.weight": {
+      "numel": 262144,
+      "nonzero": 260864,
+      "max": 9.72866331006262e-35,
+      "sum": 2.633698854599258e-31
+    },
+    "reconstruction.transformer.decoder.layers.1.linear1.bias": {
+      "numel": 1024,
+      "nonzero": 1019,
+      "max": 3.368973697118888e-35,
+      "sum": 2.5451906539759866e-33
+    },
+    "reconstruction.transformer.decoder.layers.1.linear2.weight": {
+      "numel": 262144,
+      "nonzero": 260864,
+      "max": 2.145668639053048e-34,
+      "sum": 5.329369771373867e-31
+    },
+    "reconstruction.transformer.decoder.layers.1.linear2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.660215415691108e-34,
+      "sum": 5.0534715200201227e-33
+    },
+    "reconstruction.transformer.decoder.layers.1.norm1.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 4.078944734366702e-35,
+      "sum": 1.3999180792423478e-33
+    },
+    "reconstruction.transformer.decoder.layers.1.norm1.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.672125561187838e-34,
+      "sum": 5.86774270164846e-33
+    },
+    "reconstruction.transformer.decoder.layers.1.norm2.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 4.187161961123726e-35,
+      "sum": 1.4052890782351479e-33
+    },
+    "reconstruction.transformer.decoder.layers.1.norm2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.6939909040568344e-34,
+      "sum": 5.871408407313102e-33
+    },
+    "reconstruction.transformer.decoder.layers.1.norm3.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.6813210494181376e-34,
+      "sum": 1.751410175592405e-33
+    },
+    "reconstruction.transformer.decoder.layers.1.norm3.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 2.2185775282190985e-34,
+      "sum": 6.674969733379495e-33
+    },
+    "reconstruction.transformer.decoder.layers.2.self_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 1.5853575208184114e-29,
+      "sum": 5.458519335891298e-26
+    },
+    "reconstruction.transformer.decoder.layers.2.self_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 2.7657036963618535e-32,
+      "sum": 6.179854792442386e-30
+    },
+    "reconstruction.transformer.decoder.layers.2.self_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 1.949104547416423e-19,
+      "sum": 7.538847340447449e-16
+    },
+    "reconstruction.transformer.decoder.layers.2.self_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 1.2374549585489696e-19,
+      "sum": 2.0614156464905427e-17
+    },
+    "reconstruction.transformer.decoder.layers.2.multihead_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 234333,
+      "max": 2.1860256043467146e-43,
+      "sum": 1.099633937417292e-39
+    },
+    "reconstruction.transformer.decoder.layers.2.multihead_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.2.multihead_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 2.7923460455015795e-26,
+      "sum": 1.282137522521883e-22
+    },
+    "reconstruction.transformer.decoder.layers.2.multihead_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 1.6412825060246578e-27,
+      "sum": 2.6706535889230663e-25
+    },
+    "reconstruction.transformer.decoder.layers.2.linear1.weight": {
+      "numel": 262144,
+      "nonzero": 259072,
+      "max": 1.1504705064892714e-18,
+      "sum": 5.26128247143199e-15
+    },
+    "reconstruction.transformer.decoder.layers.2.linear1.bias": {
+      "numel": 1024,
+      "nonzero": 1012,
+      "max": 7.143502301698625e-19,
+      "sum": 5.4036837447002514e-17
+    },
+    "reconstruction.transformer.decoder.layers.2.linear2.weight": {
+      "numel": 262144,
+      "nonzero": 259072,
+      "max": 2.3064465203405426e-18,
+      "sum": 1.2366681029912785e-14
+    },
+    "reconstruction.transformer.decoder.layers.2.linear2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.361287204970608e-18,
+      "sum": 9.733746611310777e-17
+    },
+    "reconstruction.transformer.decoder.layers.2.norm1.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 9.166217910320083e-19,
+      "sum": 3.141538991375548e-17
+    },
+    "reconstruction.transformer.decoder.layers.2.norm1.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 2.6191793149139252e-18,
+      "sum": 1.2792533461589785e-16
+    },
+    "reconstruction.transformer.decoder.layers.2.norm2.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 9.19493865516369e-19,
+      "sum": 3.1493723917764253e-17
+    },
+    "reconstruction.transformer.decoder.layers.2.norm2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 2.5266684691817603e-18,
+      "sum": 1.2761289857236922e-16
+    },
+    "reconstruction.transformer.decoder.layers.2.norm3.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.740000359526846e-18,
+      "sum": 6.245244065021901e-17
+    },
+    "reconstruction.transformer.decoder.layers.2.norm3.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.7263102219665302e-18,
+      "sum": 1.2092615578894776e-16
+    },
+    "reconstruction.transformer.decoder.layers.3.self_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 2.4885623008358108e-14,
+      "sum": 7.799319523549286e-11
+    },
+    "reconstruction.transformer.decoder.layers.3.self_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 7.710454064891578e-18,
+      "sum": 1.2138842931386771e-15
+    },
+    "reconstruction.transformer.decoder.layers.3.self_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 9.158403202480514e-11,
+      "sum": 3.9283014530155924e-07
+    },
+    "reconstruction.transformer.decoder.layers.3.self_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 3.588450717129099e-11,
+      "sum": 8.46813996702167e-09
+    },
+    "reconstruction.transformer.decoder.layers.3.multihead_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 2.8479518973287366e-34,
+      "sum": 1.2519449298969426e-30
+    },
+    "reconstruction.transformer.decoder.layers.3.multihead_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 3.858945485179134e-37,
+      "sum": 5.71099753242289e-35
+    },
+    "reconstruction.transformer.decoder.layers.3.multihead_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 3.8612635311352506e-10,
+      "sum": 2.884485638787737e-06
+    },
+    "reconstruction.transformer.decoder.layers.3.multihead_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 2.6184788712302343e-11,
+      "sum": 5.57449286731071e-09
+    },
+    "reconstruction.transformer.decoder.layers.3.linear1.weight": {
+      "numel": 262144,
+      "nonzero": 260608,
+      "max": 2.1912915144639555e-06,
+      "sum": 0.004757809452712536
+    },
+    "reconstruction.transformer.decoder.layers.3.linear1.bias": {
+      "numel": 1024,
+      "nonzero": 1018,
+      "max": 7.105380745997536e-07,
+      "sum": 2.4466302420478314e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.linear2.weight": {
+      "numel": 262144,
+      "nonzero": 260608,
+      "max": 7.133920121304982e-09,
+      "sum": 2.4475566533510573e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.linear2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 2.9217514452284377e-07,
+      "sum": 1.2671936929109506e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.norm1.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.0866388556205493e-07,
+      "sum": 1.5014731616247445e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.norm1.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 6.783683375033434e-07,
+      "sum": 3.071291575906798e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.norm2.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.337272005410341e-07,
+      "sum": 1.5246506336552557e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.norm2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 6.593779744434869e-07,
+      "sum": 3.064739576075226e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.norm3.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.3358408068597782e-07,
+      "sum": 6.30531076240004e-06
+    },
+    "reconstruction.transformer.decoder.layers.3.norm3.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.1072522688191384e-07,
+      "sum": 1.2741498721879907e-05
+    },
+    "reconstruction.transformer.decoder.norm.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.3488948980011628e-07,
+      "sum": 6.745385690010153e-06
+    },
+    "reconstruction.transformer.decoder.norm.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.3401087762285897e-07,
+      "sum": 1.3312313058122527e-05
+    },
+    "reconstruction.input_proj.weight": {
+      "numel": 98304,
+      "nonzero": 98304,
+      "max": 1.8218591782762084e-13,
+      "sum": 1.17471601890351e-10
+    },
+    "reconstruction.input_proj.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.3193922205321541e-14,
+      "sum": 4.5160186354364917e-13
+    },
+    "reconstruction.output_proj.weight": {
+      "numel": 98304,
+      "nonzero": 98304,
+      "max": 6.726289711878053e-07,
+      "sum": 0.0007475846214219928
+    },
+    "reconstruction.output_proj.bias": {
+      "numel": 384,
+      "nonzero": 384,
+      "max": 1.8304265836377454e-07,
+      "sum": 4.0454497138853185e-06
+    }
+  },
+  "write_pair": {
+    "reconstruction.pos_embed.0.weight": {
+      "numel": 384,
+      "nonzero": 384,
+      "max": 6.739266245858744e-05,
+      "sum": 0.0035125715658068657
+    },
+    "reconstruction.pos_embed.0.bias": {
+      "numel": 128,
+      "nonzero": 128,
+      "max": 3.281164026702754e-06,
+      "sum": 7.663259020773694e-05
+    },
+    "reconstruction.pos_embed.2.weight": {
+      "numel": 32768,
+      "nonzero": 32768,
+      "max": 5.091870661999565e-06,
+      "sum": 0.004541514907032251
+    },
+    "reconstruction.pos_embed.2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.0440428417932708e-06,
+      "sum": 0.0001325521880062297
+    },
+    "reconstruction.transformer.encoder.layers.0.self_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 3.922436313810271e-28,
+      "sum": 3.0374852497263493e-24
+    },
+    "reconstruction.transformer.encoder.layers.0.self_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 4.600900988689062e-29,
+      "sum": 8.771164138109636e-27
+    },
+    "reconstruction.transformer.encoder.layers.0.self_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 1.4232173967141892e-20,
+      "sum": 8.306845496278023e-17
+    },
+    "reconstruction.transformer.encoder.layers.0.self_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 1.3785501081176267e-21,
+      "sum": 2.403822015255132e-19
+    },
+    "reconstruction.transformer.encoder.layers.0.linear1.weight": {
+      "numel": 262144,
+      "nonzero": 260096,
+      "max": 2.9709714506262475e-15,
+      "sum": 7.747120653323059e-12
+    },
+    "reconstruction.transformer.encoder.layers.0.linear1.bias": {
+      "numel": 1024,
+      "nonzero": 1016,
+      "max": 4.2883390824199625e-16,
+      "sum": 3.15849505837934e-14
+    },
+    "reconstruction.transformer.encoder.layers.0.linear2.weight": {
+      "numel": 262144,
+      "nonzero": 260096,
+      "max": 4.8131660434342066e-15,
+      "sum": 5.2762594640598515e-12
+    },
+    "reconstruction.transformer.encoder.layers.0.linear2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 9.370592087785132e-16,
+      "sum": 1.7138034562455204e-14
+    },
+    "reconstruction.transformer.encoder.layers.0.norm1.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 6.482892022686981e-15,
+      "sum": 7.857405589888067e-14
+    },
+    "reconstruction.transformer.encoder.layers.0.norm1.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 2.2284754980738102e-15,
+      "sum": 8.305987462490366e-14
+    },
+    "reconstruction.transformer.encoder.layers.0.norm2.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 2.402757820927303e-15,
+      "sum": 1.8981998183573504e-14
+    },
+    "reconstruction.transformer.encoder.layers.0.norm2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.292811140801188e-15,
+      "sum": 2.5301514491394075e-14
+    },
+    "reconstruction.transformer.encoder.layers.1.self_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 6.03436733610439e-30,
+      "sum": 1.1255190061781405e-26
+    },
+    "reconstruction.transformer.encoder.layers.1.self_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 2.166580270294444e-34,
+      "sum": 3.166338031997807e-32
+    },
+    "reconstruction.transformer.encoder.layers.1.self_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 9.513687129425645e-23,
+      "sum": 9.300837419110026e-19
+    },
+    "reconstruction.transformer.encoder.layers.1.self_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 1.4537737762031636e-23,
+      "sum": 3.1685910670312737e-21
+    },
+    "reconstruction.transformer.encoder.layers.1.linear1.weight": {
+      "numel": 262144,
+      "nonzero": 259840,
+      "max": 8.201632833982047e-15,
+      "sum": 3.3103411505031044e-12
+    },
+    "reconstruction.transformer.encoder.layers.1.linear1.bias": {
+      "numel": 1024,
+      "nonzero": 1015,
+      "max": 1.0048992421944126e-15,
+      "sum": 1.2696018451233571e-14
+    },
+    "reconstruction.transformer.encoder.layers.1.linear2.weight": {
+      "numel": 262144,
+      "nonzero": 259840,
+      "max": 7.191569655424699e-16,
+      "sum": 1.8463533653367836e-12
+    },
+    "reconstruction.transformer.encoder.layers.1.linear2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.516631550300138e-16,
+      "sum": 5.492486043615682e-15
+    },
+    "reconstruction.transformer.encoder.layers.1.norm1.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 2.2883183757973265e-15,
+      "sum": 1.896144408207543e-14
+    },
+    "reconstruction.transformer.encoder.layers.1.norm1.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.2665729188314468e-15,
+      "sum": 2.5212057647768654e-14
+    },
+    "reconstruction.transformer.encoder.layers.1.norm2.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.4856115169607784e-16,
+      "sum": 7.801901892546745e-15
+    },
+    "reconstruction.transformer.encoder.layers.1.norm2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 2.3872511887619184e-16,
+      "sum": 8.946160395058474e-15
+    },
+    "reconstruction.transformer.encoder.layers.2.self_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 6.957192016211778e-29,
+      "sum": 2.291516191036401e-25
+    },
+    "reconstruction.transformer.encoder.layers.2.self_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 9.803341869239634e-34,
+      "sum": 1.389188526803187e-31
+    },
+    "reconstruction.transformer.encoder.layers.2.self_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 4.6612777992107284e-23,
+      "sum": 3.8708800813698596e-19
+    },
+    "reconstruction.transformer.encoder.layers.2.self_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 3.64093465436693e-24,
+      "sum": 1.1322327459487584e-21
+    },
+    "reconstruction.transformer.encoder.layers.2.linear1.weight": {
+      "numel": 262144,
+      "nonzero": 260096,
+      "max": 1.0761918666066152e-14,
+      "sum": 2.707408732968708e-12
+    },
+    "reconstruction.transformer.encoder.layers.2.linear1.bias": {
+      "numel": 1024,
+      "nonzero": 1016,
+      "max": 1.1128869432442713e-15,
+      "sum": 9.999483981451823e-15
+    },
+    "reconstruction.transformer.encoder.layers.2.linear2.weight": {
+      "numel": 262144,
+      "nonzero": 260096,
+      "max": 9.766541874143891e-16,
+      "sum": 1.2315985904731708e-12
+    },
+    "reconstruction.transformer.encoder.layers.2.linear2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.7213032977187468e-16,
+      "sum": 3.205918273162093e-15
+    },
+    "reconstruction.transformer.encoder.layers.2.norm1.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.5030042797414614e-16,
+      "sum": 7.823542737316145e-15
+    },
+    "reconstruction.transformer.encoder.layers.2.norm1.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 2.342572847772214e-16,
+      "sum": 8.939907597841842e-15
+    },
+    "reconstruction.transformer.encoder.layers.2.norm2.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 4.612239452191883e-16,
+      "sum": 9.986395628350849e-15
+    },
+    "reconstruction.transformer.encoder.layers.2.norm2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 2.6998592858579586e-16,
+      "sum": 7.520939369876599e-15
+    },
+    "reconstruction.transformer.encoder.layers.3.self_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 4.93233315374804e-32,
+      "sum": 2.7533241337118183e-28
+    },
+    "reconstruction.transformer.encoder.layers.3.self_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 1.2579401266756049e-33,
+      "sum": 2.476515041391484e-31
+    },
+    "reconstruction.transformer.encoder.layers.3.self_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 5.547993744280786e-23,
+      "sum": 5.003947431554051e-19
+    },
+    "reconstruction.transformer.encoder.layers.3.self_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 6.251802348827946e-24,
+      "sum": 1.669819970596707e-21
+    },
+    "reconstruction.transformer.encoder.layers.3.linear1.weight": {
+      "numel": 262144,
+      "nonzero": 261376,
+      "max": 6.331140310362332e-14,
+      "sum": 4.8437968046266544e-12
+    },
+    "reconstruction.transformer.encoder.layers.3.linear1.bias": {
+      "numel": 1024,
+      "nonzero": 1021,
+      "max": 7.467686408482721e-15,
+      "sum": 1.6758682386697893e-14
+    },
+    "reconstruction.transformer.encoder.layers.3.linear2.weight": {
+      "numel": 262144,
+      "nonzero": 261376,
+      "max": 7.52457642347299e-16,
+      "sum": 1.140176061203979e-12
+    },
+    "reconstruction.transformer.encoder.layers.3.linear2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.8847336726800337e-17,
+      "sum": 7.615275652673797e-16
+    },
+    "reconstruction.transformer.encoder.layers.3.norm1.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 4.388662723483946e-16,
+      "sum": 9.935508429978653e-15
+    },
+    "reconstruction.transformer.encoder.layers.3.norm1.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 2.5468973116824487e-16,
+      "sum": 7.602210487099754e-15
+    },
+    "reconstruction.transformer.encoder.layers.3.norm2.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.066493042899022e-15,
+      "sum": 1.5042242963920517e-14
+    },
+    "reconstruction.transformer.encoder.layers.3.norm2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.0435185182843903e-16,
+      "sum": 4.554639305954459e-15
+    },
+    "reconstruction.transformer.decoder.layers.0.self_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.self_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.self_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.self_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.multihead_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.multihead_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.multihead_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.multihead_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.linear1.weight": {
+      "numel": 262144,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.linear1.bias": {
+      "numel": 1024,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.linear2.weight": {
+      "numel": 262144,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.linear2.bias": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.norm1.weight": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.norm1.bias": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.norm2.weight": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.norm2.bias": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.norm3.weight": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.0.norm3.bias": {
+      "numel": 256,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.1.self_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 233836,
+      "max": 3.993700623325729e-43,
+      "sum": 1.2043193404931419e-39
+    },
+    "reconstruction.transformer.decoder.layers.1.self_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 966,
+      "max": 1.401298464324817e-44,
+      "sum": 2.5769878758933386e-42
+    },
+    "reconstruction.transformer.decoder.layers.1.self_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 6.43835973738942e-37,
+      "sum": 5.7529009443349534e-33
+    },
+    "reconstruction.transformer.decoder.layers.1.self_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 1.4817187365638886e-36,
+      "sum": 3.3479681640826705e-34
+    },
+    "reconstruction.transformer.decoder.layers.1.multihead_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.1.multihead_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 0,
+      "max": 0.0,
+      "sum": 0.0
+    },
+    "reconstruction.transformer.decoder.layers.1.multihead_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 498994,
+      "max": 5.28289521050456e-43,
+      "sum": 6.901966666573169e-39
+    },
+    "reconstruction.transformer.decoder.layers.1.multihead_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2028,
+      "max": 9.949219096706201e-44,
+      "sum": 2.5484013872211123e-41
+    },
+    "reconstruction.transformer.decoder.layers.1.linear1.weight": {
+      "numel": 262144,
+      "nonzero": 260864,
+      "max": 9.314384777316156e-35,
+      "sum": 3.612304719526047e-31
+    },
+    "reconstruction.transformer.decoder.layers.1.linear1.bias": {
+      "numel": 1024,
+      "nonzero": 1019,
+      "max": 3.9239861099245156e-35,
+      "sum": 3.4323116286285966e-33
+    },
+    "reconstruction.transformer.decoder.layers.1.linear2.weight": {
+      "numel": 262144,
+      "nonzero": 260864,
+      "max": 2.566396204722836e-34,
+      "sum": 7.171866418123919e-31
+    },
+    "reconstruction.transformer.decoder.layers.1.linear2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.9650853857066378e-34,
+      "sum": 6.745405354880766e-33
+    },
+    "reconstruction.transformer.decoder.layers.1.norm1.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 7.68457104345067e-35,
+      "sum": 2.1558358845859436e-33
+    },
+    "reconstruction.transformer.decoder.layers.1.norm1.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.3266582177688556e-34,
+      "sum": 7.823024372633744e-33
+    },
+    "reconstruction.transformer.decoder.layers.1.norm2.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 7.599770146298381e-35,
+      "sum": 2.1612347097340796e-33
+    },
+    "reconstruction.transformer.decoder.layers.1.norm2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.3445166631461088e-34,
+      "sum": 7.826885871576195e-33
+    },
+    "reconstruction.transformer.decoder.layers.1.norm3.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.5115584282009127e-34,
+      "sum": 2.7858670611641035e-33
+    },
+    "reconstruction.transformer.decoder.layers.1.norm3.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 2.6318563167955118e-34,
+      "sum": 9.015160784727798e-33
+    },
+    "reconstruction.transformer.decoder.layers.2.self_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 1.4546569558657367e-30,
+      "sum": 7.033801224205376e-27
+    },
+    "reconstruction.transformer.decoder.layers.2.self_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 1.8668108070013305e-32,
+      "sum": 3.984480477987915e-30
+    },
+    "reconstruction.transformer.decoder.layers.2.self_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 1.5189080733550243e-19,
+      "sum": 5.892896093716445e-16
+    },
+    "reconstruction.transformer.decoder.layers.2.self_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 1.0170221174256421e-19,
+      "sum": 1.605771808744078e-17
+    },
+    "reconstruction.transformer.decoder.layers.2.multihead_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 372085,
+      "max": 1.624104920152463e-42,
+      "sum": 7.904644763243827e-39
+    },
+    "reconstruction.transformer.decoder.layers.2.multihead_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 28,
+      "max": 1.401298464324817e-45,
+      "sum": 3.923635700109488e-44
+    },
+    "reconstruction.transformer.decoder.layers.2.multihead_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 3.467779229610707e-26,
+      "sum": 1.3572893348452852e-22
+    },
+    "reconstruction.transformer.decoder.layers.2.multihead_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 1.4774667568149683e-27,
+      "sum": 2.2517364007764344e-25
+    },
+    "reconstruction.transformer.decoder.layers.2.linear1.weight": {
+      "numel": 262144,
+      "nonzero": 259072,
+      "max": 1.1458798608847553e-18,
+      "sum": 5.366878680834394e-15
+    },
+    "reconstruction.transformer.decoder.layers.2.linear1.bias": {
+      "numel": 1024,
+      "nonzero": 1012,
+      "max": 7.099677755857683e-19,
+      "sum": 5.387434939619505e-17
+    },
+    "reconstruction.transformer.decoder.layers.2.linear2.weight": {
+      "numel": 262144,
+      "nonzero": 259072,
+      "max": 2.216413287338127e-18,
+      "sum": 1.237806599975683e-14
+    },
+    "reconstruction.transformer.decoder.layers.2.linear2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.3519249680025797e-18,
+      "sum": 9.66656498719269e-17
+    },
+    "reconstruction.transformer.decoder.layers.2.norm1.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 9.113823256345209e-19,
+      "sum": 3.124502710351651e-17
+    },
+    "reconstruction.transformer.decoder.layers.2.norm1.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 2.561849287814253e-18,
+      "sum": 1.260183722840528e-16
+    },
+    "reconstruction.transformer.decoder.layers.2.norm2.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 9.091861611081926e-19,
+      "sum": 3.13182226615601e-17
+    },
+    "reconstruction.transformer.decoder.layers.2.norm2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 2.4733128381302524e-18,
+      "sum": 1.2570403041639285e-16
+    },
+    "reconstruction.transformer.decoder.layers.2.norm3.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.996312198493752e-18,
+      "sum": 6.443617857779878e-17
+    },
+    "reconstruction.transformer.decoder.layers.2.norm3.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.72655072472963e-18,
+      "sum": 1.2094277881053762e-16
+    },
+    "reconstruction.transformer.decoder.layers.3.self_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 3.903451387533667e-15,
+      "sum": 1.2806563101652735e-11
+    },
+    "reconstruction.transformer.decoder.layers.3.self_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 7.946183892459363e-19,
+      "sum": 1.2497071164230744e-16
+    },
+    "reconstruction.transformer.decoder.layers.3.self_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 9.177493487388944e-11,
+      "sum": 3.9343646562883805e-07
+    },
+    "reconstruction.transformer.decoder.layers.3.self_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 3.5989756314025456e-11,
+      "sum": 8.477244684002017e-09
+    },
+    "reconstruction.transformer.decoder.layers.3.multihead_attn.Wk.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 1.673035880543504e-34,
+      "sum": 7.584349266618421e-31
+    },
+    "reconstruction.transformer.decoder.layers.3.multihead_attn.Wk.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 2.92726271785309e-37,
+      "sum": 4.328483014386451e-35
+    },
+    "reconstruction.transformer.decoder.layers.3.multihead_attn.Wq.weight": {
+      "numel": 524288,
+      "nonzero": 524288,
+      "max": 3.8553957248943505e-10,
+      "sum": 2.789282916637603e-06
+    },
+    "reconstruction.transformer.decoder.layers.3.multihead_attn.Wq.bias": {
+      "numel": 2048,
+      "nonzero": 2048,
+      "max": 2.4679737420374437e-11,
+      "sum": 5.3158251134277634e-09
+    },
+    "reconstruction.transformer.decoder.layers.3.linear1.weight": {
+      "numel": 262144,
+      "nonzero": 260608,
+      "max": 2.18999593926128e-06,
+      "sum": 0.0047586215659976006
+    },
+    "reconstruction.transformer.decoder.layers.3.linear1.bias": {
+      "numel": 1024,
+      "nonzero": 1018,
+      "max": 7.107393003025209e-07,
+      "sum": 2.4471335564157926e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.linear2.weight": {
+      "numel": 262144,
+      "nonzero": 260608,
+      "max": 7.134119961449414e-09,
+      "sum": 2.4480856154696085e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.linear2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 2.9234070098027587e-07,
+      "sum": 1.2677697668550536e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.norm1.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.0882495138939703e-07,
+      "sum": 1.5016614270280115e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.norm1.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 6.786296466998465e-07,
+      "sum": 3.0719478672835976e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.norm2.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.339809779845382e-07,
+      "sum": 1.5249171156028751e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.norm2.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 6.596558250748785e-07,
+      "sum": 3.0655108275823295e-05
+    },
+    "reconstruction.transformer.decoder.layers.3.norm3.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.3358607020563795e-07,
+      "sum": 6.306396244326606e-06
+    },
+    "reconstruction.transformer.decoder.layers.3.norm3.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.1090678476175526e-07,
+      "sum": 1.2747482287522871e-05
+    },
+    "reconstruction.transformer.decoder.norm.weight": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.3489095351815195e-07,
+      "sum": 6.746593498974107e-06
+    },
+    "reconstruction.transformer.decoder.norm.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 3.342094601066492e-07,
+      "sum": 1.3318669516593218e-05
+    },
+    "reconstruction.input_proj.weight": {
+      "numel": 98304,
+      "nonzero": 98304,
+      "max": 2.5660503995099393e-14,
+      "sum": 1.713361570676586e-11
+    },
+    "reconstruction.input_proj.bias": {
+      "numel": 256,
+      "nonzero": 256,
+      "max": 1.8556259942525705e-15,
+      "sum": 6.880628879157857e-14
+    },
+    "reconstruction.output_proj.weight": {
+      "numel": 98304,
+      "nonzero": 98304,
+      "max": 6.729771371283277e-07,
+      "sum": 0.00074771698564291
+    },
+    "reconstruction.output_proj.bias": {
+      "numel": 384,
+      "nonzero": 384,
+      "max": 1.8318915806503355e-07,
+      "sum": 4.047114998684265e-06
+    }
+  }
+}

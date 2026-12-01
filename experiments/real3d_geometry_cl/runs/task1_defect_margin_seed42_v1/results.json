@@ -1,0 +1,126 @@
+{
+  "development": {
+    "reconstruction": {
+      "per_class": {
+        "fish": {
+          "obj-AUROC": 1.0,
+          "pixel-AUROC": 0.5687168434274438
+        },
+        "seahorse": {
+          "obj-AUROC": 0.75,
+          "pixel-AUROC": 0.5421413316256831
+        },
+        "toffees": {
+          "obj-AUROC": 0.75,
+          "pixel-AUROC": 0.5413762256375227
+        }
+      },
+      "mean": {
+        "obj-AUROC": 0.8333333333333334,
+        "pixel-AUROC": 0.5507448002302165
+      }
+    },
+    "defect_margin": {
+      "per_class": {
+        "fish": {
+          "obj-AUROC": 1.0,
+          "pixel-AUROC": 0.5748378468047965
+        },
+        "seahorse": {
+          "obj-AUROC": 0.75,
+          "pixel-AUROC": 0.5398138006982393
+        },
+        "toffees": {
+          "obj-AUROC": 0.75,
+          "pixel-AUROC": 0.5277969823542805
+        }
+      },
+      "mean": {
+        "obj-AUROC": 0.8333333333333334,
+        "pixel-AUROC": 0.5474828766191054
+      }
+    },
+    "nearest_neighbor": {
+      "per_class": {
+        "fish": {
+          "obj-AUROC": 1.0,
+          "pixel-AUROC": 0.5930663373557983
+        },
+        "seahorse": {
+          "obj-AUROC": 1.0,
+          "pixel-AUROC": 0.5584109465695204
+        },
+        "toffees": {
+          "obj-AUROC": 0.75,
+          "pixel-AUROC": 0.5707779909684274
+        }
+      },
+      "mean": {
+        "obj-AUROC": 0.9166666666666666,
+        "pixel-AUROC": 0.5740850916312487
+      }
+    }
+  },
+  "real_test": {
+    "reconstruction": {
+      "per_class": {
+        "fish": {
+          "obj-AUROC": 0.6836,
+          "pixel-AUROC": 0.6310028219165893
+        },
+        "seahorse": {
+          "obj-AUROC": 0.6407999999999999,
+          "pixel-AUROC": 0.4794144616780683
+        },
+        "toffees": {
+          "obj-AUROC": 0.7152,
+          "pixel-AUROC": 0.6224904166688028
+        }
+      },
+      "mean": {
+        "obj-AUROC": 0.6798666666666665,
+        "pixel-AUROC": 0.5776359000878201
+      }
+    },
+    "defect_margin": {
+      "per_class": {
+        "fish": {
+          "obj-AUROC": 0.7948000000000001,
+          "pixel-AUROC": 0.6236803252648587
+        },
+        "seahorse": {
+          "obj-AUROC": 0.7292,
+          "pixel-AUROC": 0.4966376402694133
+        },
+        "toffees": {
+          "obj-AUROC": 0.7176000000000001,
+          "pixel-AUROC": 0.5929682498411744
+        }
+      },
+      "mean": {
+        "obj-AUROC": 0.7472,
+        "pixel-AUROC": 0.5710954051251488
+      }
+    },
+    "nearest_neighbor": {
+      "per_class": {
+        "fish": {
+          "obj-AUROC": 0.6912,
+          "pixel-AUROC": 0.6812695282981982
+        },
+        "seahorse": {
+          "obj-AUROC": 0.6908,
+          "pixel-AUROC": 0.5329024142308018
+        },
+        "toffees": {
+          "obj-AUROC": 0.6911999999999999,
+          "pixel-AUROC": 0.7209941114782745
+        }
+      },
+      "mean": {
+        "obj-AUROC": 0.6910666666666666,
+        "pixel-AUROC": 0.6450553513357582
+      }
+    }
+  }
+}

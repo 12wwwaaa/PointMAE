@@ -1,0 +1,24 @@
+test_estimator_mean_accumulation_modes_rng_and_existing_gradients (tools.test_ewc_utils_v2.Tests) ... ok
+test_lazy_kaa_buffers_are_restored_strictly (tools.test_ewc_utils_v2.Tests) ... ok
+test_manual_gradient_matches_autograd_including_unused_parameter (tools.test_ewc_utils_v2.Tests) ... ok
+test_recovery_reproduces_next_adamw_step_with_ewc_and_scheduler (tools.test_ewc_utils_v2.Tests) ... ok
+test_zero_lambda_does_not_create_or_change_gradients (tools.test_ewc_utils_v2.Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.290s
+
+OK
+test_lambda_zero_matches_baseline_for_both_task_optimizers (__main__.FlowTest) ... [W reducer.cpp:1298] Warning: find_unused_parameters=True was specified in DDP constructor, but did not find any unused parameters in the forward pass. This flag results in an extra traversal of the autograd graph every iteration,  which can adversely affect performance. If your model indeed never has any unused parameters in the forward pass, consider turning this flag off. Note that this warning may be a false positive if your model has flow control causing later iterations to have unused parameters. (function operator())
+/data/lxw/ENTER/envs/CL3AD/lib/python3.8/site-packages/torch/optim/lr_scheduler.py:381: UserWarning: To get the last learning rate computed by the scheduler, please use `get_last_lr()`.
+  warnings.warn("To get the last learning rate computed by the scheduler, "
+/data/lxw/C3DAD/utils/ConstrainedSGD.py:82: UserWarning: This overload of add_ is deprecated:
+	add_(Number alpha, Tensor other)
+Consider using one of the following signatures instead:
+	add_(Tensor other, *, Number alpha) (Triggered internally at ../torch/csrc/utils/python_arg_parser.cpp:1420.)
+  p.data.add_(-group['lr'], d_p)
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.124s
+
+OK

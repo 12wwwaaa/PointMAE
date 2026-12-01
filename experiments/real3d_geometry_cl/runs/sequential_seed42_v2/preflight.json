@@ -1,0 +1,73 @@
+{
+  "evaluation": {
+    "projection_matches_reference": true,
+    "auc_direction_and_constant_scores_checked": true,
+    "auc_matches_original_normalization": true,
+    "stage_task_matrix_checked": true
+  },
+  "cumulative_evaluator": {
+    "actual_evaluator_two_stages": true,
+    "evaluation_cache_resume_without_forward": true,
+    "old_new_metrics_and_csv_checked": true,
+    "real_test_examples_used": false
+  },
+  "status": "passed",
+  "protocol_id": "790b6a37ab7b52d1832305d0d401fd7d1c6e0bbbf6259dec0266514b6e3b4e89",
+  "recovery": {
+    "next_epoch_loss_exact": true,
+    "parameters_exact": true,
+    "optimizer_exact": true,
+    "progress_exact": true,
+    "rng_exact": true
+  },
+  "backbone_unchanged": true,
+  "formal_checkpoint_not_created": true,
+  "next_epoch_losses": [
+    0.5021849870681763,
+    0.4686686396598816,
+    0.46081268787384033,
+    0.432609885931015,
+    0.410245418548584,
+    0.4106234908103943,
+    0.3894873559474945,
+    0.3678486943244934,
+    0.36928486824035645,
+    0.34695160388946533,
+    0.3297717571258545,
+    0.3282988965511322
+  ],
+  "train_counts": [
+    12,
+    12,
+    12,
+    12
+  ],
+  "test_counts": [
+    300,
+    606,
+    906,
+    1206
+  ],
+  "classes_by_task": [
+    [
+      "fish",
+      "seahorse",
+      "toffees"
+    ],
+    [
+      "car",
+      "chicken",
+      "gemstone"
+    ],
+    [
+      "candybar",
+      "duck",
+      "starfish"
+    ],
+    [
+      "airplane",
+      "diamond",
+      "shell"
+    ]
+  ]
+}

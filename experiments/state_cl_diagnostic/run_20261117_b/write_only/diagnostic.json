@@ -1,0 +1,6 @@
+{
+  "branch": "write_only",
+  "steps": 100,
+  "old_normal_output_mse": 1.9550644362690644e-08,
+  "claim": "mechanism diagnostic only; no benchmark conclusion from 100 steps"
+}

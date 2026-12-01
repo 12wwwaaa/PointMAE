@@ -1,0 +1,178 @@
+{
+  "config": {
+    "method": "sequential",
+    "seed": 42,
+    "output_dir": "experiments/real3d_geometry_cl/runs/sequential_seed42_v2",
+    "cache_dir": "experiments/real3d_geometry_cl/train_feature_cache",
+    "dataset": {
+      "data_dir": "/data/lxw/datasets/real3D_down",
+      "task_num": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "train_prefix": "data/Real3D/1/train",
+      "test_prefix": "data/Real3D/1/test"
+    },
+    "trainer": {
+      "max_epoch": 500,
+      "clip_max_norm": 0.1,
+      "checkpoint_freq_epoch": 10,
+      "optimizer": {
+        "lr": 0.0001,
+        "betas": [
+          0.9,
+          0.999
+        ],
+        "weight_decay": 0.0001
+      }
+    },
+    "evaluation": {
+      "smooth_kernel": 511
+    },
+    "net": [
+      {
+        "name": "backbone",
+        "type": "models.backbones.pointmae_standard.FrozenStandardPointMAE",
+        "frozen": true,
+        "kwargs": {
+          "checkpoint_path": "pretrain_ckp/modelnet_8k.pth",
+          "group_size": 128,
+          "num_group": 8192,
+          "feature_layers": [
+            11
+          ],
+          "query_chunk": 256,
+          "center_input": true
+        }
+      },
+      {
+        "name": "reconstruction",
+        "type": "models.reconstructions.masked_latent.MaskedLatentReconstructor",
+        "prev": "backbone",
+        "kwargs": {
+          "inplanes": 384,
+          "hidden_dim": 256,
+          "nhead": 8,
+          "num_latents": 128,
+          "latent_depth": 2,
+          "decoder_depth": 2,
+          "feedforward_dim": 1024,
+          "folds": 4,
+          "eval_mask_mode": "geometry_hash"
+        }
+      }
+    ]
+  },
+  "torch": "1.13.0+cu117",
+  "checkpoint_sha256": "e8158ff52954566535af15003f88e005b5d842c751e015f063f5746602ce7f4e",
+  "source_sha256": {
+    "tools/train_val_geometry_cl.py": "90f2a3905eb8a7d72e16934ac2859cee04507e082af08bfabf954b0d223e5edd",
+    "tools/geometry_cl_utils.py": "a286e35eb84a5a8b9431c88143a13dd626e5c8559e2018fb2e4178cb1e9bc87b",
+    "models/backbones/pointmae_standard.py": "110204c88fd8630fb6a6a8e7a649ac4d09aa2518220ea4ad33fbc7979ed6479d",
+    "models/backbones/pointmae/pointmae.py": "e936c2520e03ae4532d14511b058adab24c1e1911dbefaf24822aa1672abcce2",
+    "models/reconstructions/masked_latent.py": "660f0c49960b572bd2e30e31d54628d36fb9f72f4a43167e4361478415b53a9e",
+    "models/model_helper.py": "113ce72eee3029fb74c648ab7b023f9ddfd76c09e6f02b76805db37c85ef0ee4",
+    "datasets/custom_dataset.py": "f5eb7ad20a012ce276e14e58c2c92a3092444d04871294ea2da177108b45c86d",
+    "utils/eval_helper.py": "94f1b3fabd8a0b9e64d0206b423943c3344c083b98de3530674b2b845f31d79e"
+  },
+  "meta_sha256": {
+    "data/Real3D/1/train_3_3_3_3_1.json": "a7fe0aeccc838038a59ca7759c0d27c43a491afdf21cd8be4ed1c446f50cc717",
+    "data/Real3D/1/test_3_3_3_3_1.json": "cb98ed20ac5fa42071a6313f02d3fd9c969967de8549e076a8f989d0df4a09ac",
+    "data/Real3D/1/train_3_3_3_3_2.json": "6f30ebf1a4d98cfc6c4800f5fc93f9a171457122e4e7a1ccb39bfabd25f47a93",
+    "data/Real3D/1/test_3_3_3_3_2.json": "0e968ee8ee0757f4cc4801886bb2a9c523397871a4f80371cc4d470f6656485c",
+    "data/Real3D/1/train_3_3_3_3_3.json": "86ecec7e834f621f8393918dc36195a822fe7b3eb6eb0debf8915d077225dd4c",
+    "data/Real3D/1/test_3_3_3_3_3.json": "13c4a1b8c517e0b22c536e2affc76fed31bf1ec7c9d74dd46974b82f7396b0ee",
+    "data/Real3D/1/train_3_3_3_3_4.json": "7a6d264caced3df684c9ecf8a96fed0a53708cf591984a033d7cece3f6a5a047",
+    "data/Real3D/1/test_3_3_3_3_4.json": "c810e48be56477612306e1c6846624d77f193cb62f94795ab52a1a0b214621c4"
+  },
+  "train_input_sha256": {
+    "/data/lxw/datasets/real3D_down/toffees/train/216_template.pcd": "963790f8bcca858294758f6854949a297e3100bfe827f7e5175c03fae9d1d889",
+    "/data/lxw/datasets/real3D_down/toffees/train/117_template.pcd": "58ed0cb9cd21fa941e209b3538ad7edde3fd6dda86fbb011b6e1d9d8890cd2d6",
+    "/data/lxw/datasets/real3D_down/toffees/train/251_template.pcd": "5a9b64b7c58ec03eff7ae03814f5ab8b1f6cf9a8cd63489afdec28b73e6a1896",
+    "/data/lxw/datasets/real3D_down/toffees/train/177_template.pcd": "2d217788891a468b859b3be286cbaf02ed2ba6693a398b9911f0daac52240fde",
+    "/data/lxw/datasets/real3D_down/seahorse/train/173_template.pcd": "470467b09817e8e6b08f7c2470fd74efdba5db9500c5509658f0f7676091cc1f",
+    "/data/lxw/datasets/real3D_down/seahorse/train/52_template.pcd": "c2614eea1b24232e94c3e88e762f6111b75c0ed0d724a8de44dc0cc1f58b266e",
+    "/data/lxw/datasets/real3D_down/seahorse/train/112_template.pcd": "e6c2d4c9367ecf8e9231d93776075934fca657a679348d78aff4447a868082fd",
+    "/data/lxw/datasets/real3D_down/seahorse/train/81_template.pcd": "e6067836420ccbaecd42b0eb289f7e8b6ec9839417476ccbe789f70cece21fb8",
+    "/data/lxw/datasets/real3D_down/fish/train/176_template.pcd": "9d0167be9a4bf5d6136c0e95f177078c07afa79a013af8b240655d151a4bba52",
+    "/data/lxw/datasets/real3D_down/fish/train/47_template.pcd": "34940ab62e52bbd01ce445f6539ae0e6f8d640e373f24a606ebd46fe932a63db",
+    "/data/lxw/datasets/real3D_down/fish/train/147_template.pcd": "22273cbdc37dc599f0594b918ec5d414e47b829fb2560166968f9dff140a522f",
+    "/data/lxw/datasets/real3D_down/fish/train/94_template.pcd": "c1417deec24c57a2e1d78ba70b723677398b4f8926391b56190570061fec1385",
+    "/data/lxw/datasets/real3D_down/car/train/86_template.pcd": "440d6e8c86a85a4b5d60732c68ffa47d08477678d8ffea6c9c5c87efd7be37a0",
+    "/data/lxw/datasets/real3D_down/car/train/153_template.pcd": "c42b817adc0325113d14371b96b82c2188a897cb278de689a54466298b3f8b7b",
+    "/data/lxw/datasets/real3D_down/car/train/40_template.pcd": "6a57677d0fc25f2f91e5cb8061e93733b0e662722a45a3f845326e8cedec5885",
+    "/data/lxw/datasets/real3D_down/car/train/184_template.pcd": "fc7b9adbb9c55ca4f46460fb41256bc1d95e72f0504b3a54ea73a6e0d1efff9c",
+    "/data/lxw/datasets/real3D_down/chicken/train/4_template.pcd": "771fe42b49a5928d84c256f8f1b4056c39080dd92f8ac9050a42087fd8741d83",
+    "/data/lxw/datasets/real3D_down/chicken/train/2_template.pcd": "ad5858a0dc0e2ef6e2ac35a20ebbece6c52f5874307ebf2bffc68590117c74b3",
+    "/data/lxw/datasets/real3D_down/chicken/train/1_template.pcd": "2a9571fedad9b3c16bdbcf4f83ee558c693f2b598f738f9297022de438603f34",
+    "/data/lxw/datasets/real3D_down/chicken/train/3_template.pcd": "75cd4030ee0f59e2299efda2a4a1d4625ad785f4d5dfbb24b8a2740733275b4d",
+    "/data/lxw/datasets/real3D_down/gemstone/train/670_template.pcd": "c9937cf31934c138dc7babc2af8f3558477a360b4a94a0f1ba7fbbaba0cf701f",
+    "/data/lxw/datasets/real3D_down/gemstone/train/176_template.pcd": "018b153b1826443695f2a2d3e63bee15b266315d08e493a1ceec8018fdf599b1",
+    "/data/lxw/datasets/real3D_down/gemstone/train/534_template.pcd": "faaadef1d0714a0d95cbcb8fc8c120fb0f65b2ea32c56f8c5c0d1da1fc462cb9",
+    "/data/lxw/datasets/real3D_down/gemstone/train/737_template.pcd": "78a0da331e08f20bc5bb1ac22d879269073e40c2b440713d130a022eb470a16a",
+    "/data/lxw/datasets/real3D_down/starfish/train/139_template.pcd": "f038813c724fa655a4b674e9c363f34e384f6d5d3279e255024273c30826a39c",
+    "/data/lxw/datasets/real3D_down/starfish/train/105_template.pcd": "a2b8294ed8d3598b846764df1e08f2cdb2d1bb9ee6b026c8d8d1b7d3333fd94e",
+    "/data/lxw/datasets/real3D_down/starfish/train/84_template.pcd": "278a96c5d02bc90102263f39ff3c3fe8f145a3c551d3acdbd9255bf2d32eb4b2",
+    "/data/lxw/datasets/real3D_down/starfish/train/41_template.pcd": "9044817724ff0f2f5c7087a0e3633126a3a59473ff3e09a5b62e890c74e69e63",
+    "/data/lxw/datasets/real3D_down/candybar/train/45_template.pcd": "9b83f09c514e4093ae226698a00263a70a0c6f6e8787d4dad036231b32abf163",
+    "/data/lxw/datasets/real3D_down/candybar/train/123_template.pcd": "c3d1af3b0aa9d598b50433810a5c9330155228974d02f7b8970c31d4b01a4f35",
+    "/data/lxw/datasets/real3D_down/candybar/train/76_template.pcd": "f0157dac9c959e76ee8b291971e2ec09ae32baddc8a66b97a408f6b8639feeaa",
+    "/data/lxw/datasets/real3D_down/candybar/train/99_template.pcd": "ef759d288549d1e87e381028bd12eed9a66380f15797986b2ef11c45272f5640",
+    "/data/lxw/datasets/real3D_down/duck/train/261_template.pcd": "c39881ee43b9f9ef03d305be35aef6b6a673e9bc72484d4288d60404cced0348",
+    "/data/lxw/datasets/real3D_down/duck/train/164_template.pcd": "85b4a3780b15353527c9118d1f105996e8b97f36793cb9fcd49e86b2ed7fe6aa",
+    "/data/lxw/datasets/real3D_down/duck/train/514_template.pcd": "849f77e5df496343b08a7c641e17a6c8fd958daad3909b6593b0e05b4be0ac97",
+    "/data/lxw/datasets/real3D_down/duck/train/107_template.pcd": "fc46abdb173e4c80de618a881604e8a1ae0d2141a0cec9760ae2335d0994f227",
+    "/data/lxw/datasets/real3D_down/shell/train/63_template.pcd": "0bafb43881691e1dd2f1df3d9727414a67c96937f5543b3411f9916d80c3a4ec",
+    "/data/lxw/datasets/real3D_down/shell/train/231_template.pcd": "4d8f7e8ae8730f92eb76cbf5bad4ddb4ea2303d7e5303a0c4f791d3d50e87101",
+    "/data/lxw/datasets/real3D_down/shell/train/126_template.pcd": "78fde4ab24a3ceaec2f027286c23ee9670280604c38a02e5a10da07b214786c8",
+    "/data/lxw/datasets/real3D_down/shell/train/184_template.pcd": "ca8780568db000c1c8237b4dd5ab812fadb184725e858bb3b6e5cc6a67c36e5f",
+    "/data/lxw/datasets/real3D_down/airplane/train/287_template.pcd": "938ce4bb5550ec4361d152b3dfedded29a7cb89a63fd5099c7be3c6f81c5ea54",
+    "/data/lxw/datasets/real3D_down/airplane/train/60_template.pcd": "0d6c4371cf0e24ae8fc42254af6b8272662eefaee8771743f867fc81ed1496a1",
+    "/data/lxw/datasets/real3D_down/airplane/train/446_template.pcd": "c3412aa72e5a8ffce8e5a56c5a7528676a541456ba80c80b771470df84e29591",
+    "/data/lxw/datasets/real3D_down/airplane/train/128_template.pcd": "2a65694982c41d7586a8223ce17856cc0ada0da799267d3817e8c3f415b5b4aa",
+    "/data/lxw/datasets/real3D_down/diamond/train/172_template.pcd": "9facf50133d5298799f4e8ab2ecf612601f8b994a25516429a11f7cdd3023f98",
+    "/data/lxw/datasets/real3D_down/diamond/train/40_template.pcd": "6a15aa298cb6d66fd073c24fdd2eb1fb8f548595326da93bf71a0428e5c200f2",
+    "/data/lxw/datasets/real3D_down/diamond/train/126_template.pcd": "9c060482d90b4dce74052c31c2577c46f7df1f9f0139a29bb1df21f7184f5e93",
+    "/data/lxw/datasets/real3D_down/diamond/train/87_template.pcd": "eee04c07d3c1f065adcead50f82b443d46299979a66c1411a37dfa3b306ca347"
+  },
+  "classes_by_task": [
+    [
+      "fish",
+      "seahorse",
+      "toffees"
+    ],
+    [
+      "car",
+      "chicken",
+      "gemstone"
+    ],
+    [
+      "candybar",
+      "duck",
+      "starfish"
+    ],
+    [
+      "airplane",
+      "diamond",
+      "shell"
+    ]
+  ],
+  "train_counts": [
+    12,
+    12,
+    12,
+    12
+  ],
+  "test_counts": [
+    300,
+    606,
+    906,
+    1206
+  ],
+  "selection": "fixed task-end epoch, no test-based checkpoint selection",
+  "optimizer_policy": "AdamW with constant learning rate, carried across tasks",
+  "evaluation": "cumulative per-class object/point AUROC, no sign inversion",
+  "classification": "not trained or evaluated"
+}

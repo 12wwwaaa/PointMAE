@@ -1,0 +1,103 @@
+{
+  "mechanism": {
+    "masked_feature_copy_path_absent": true,
+    "context_affects_predictions": true,
+    "eval_all_tokens_covered": true,
+    "uneven_fold_size_checked": true,
+    "sample_history_independent": true,
+    "persistent_buffers": 0,
+    "eval_rng_unchanged": true,
+    "masked_loss_checked": true,
+    "random_training_mask_checked": true,
+    "all_parameter_gradients_finite": true
+  },
+  "seed": 20261118,
+  "torch": "1.13.0+cu117",
+  "status": "passed",
+  "config": {
+    "net": [
+      {
+        "name": "backbone",
+        "type": "models.backbones.pointmae_standard.FrozenStandardPointMAE",
+        "frozen": true,
+        "kwargs": {
+          "checkpoint_path": "pretrain_ckp/modelnet_8k.pth",
+          "group_size": 128,
+          "num_group": 8192,
+          "feature_layers": [
+            11
+          ],
+          "query_chunk": 256,
+          "center_input": true
+        }
+      },
+      {
+        "name": "reconstruction",
+        "type": "models.reconstructions.masked_latent.MaskedLatentReconstructor",
+        "prev": "backbone",
+        "kwargs": {
+          "inplanes": 384,
+          "hidden_dim": 256,
+          "nhead": 8,
+          "num_latents": 128,
+          "latent_depth": 2,
+          "decoder_depth": 2,
+          "feedforward_dim": 1024,
+          "folds": 4
+        }
+      }
+    ]
+  },
+  "pointcloud": "/data/lxw/datasets/real3D_down/fish/train/147_template.pcd",
+  "input_points": 150000,
+  "optimizer": {
+    "type": "AdamW",
+    "lr": 0.0001,
+    "weight_decay": 0.0001
+  },
+  "steps": 5,
+  "masked_mse_before_each_step": [
+    1.014133095741272,
+    0.8851176500320435,
+    0.8040499687194824,
+    0.7419242858886719,
+    0.6918409466743469
+  ],
+  "masked_mse_after_last_step": 0.6497438549995422,
+  "trainable_parameters": 4247936,
+  "backbone_frozen_and_unchanged": true,
+  "end_to_end_matches_cached_features": true,
+  "eval_repeat_exact": true,
+  "eval_state_unchanged": true,
+  "shapes": {
+    "feature_rec": [
+      1,
+      384,
+      8192
+    ],
+    "feature_align": [
+      1,
+      384,
+      8192
+    ],
+    "loss_mask": [
+      1,
+      8192
+    ],
+    "pred": [
+      1,
+      1,
+      8192
+    ]
+  },
+  "seconds_training_and_checks": 1.4106438348535448,
+  "peak_allocated_mib": 6369.48193359375,
+  "peak_reserved_mib": 8408.0,
+  "source_sha256": {
+    "tools/check_masked_latent.py": "aa2e22da557c7e2df4b2838102ce860f4888b60f05923e3efba8a44fac880c59",
+    "experiments/real3d_geometry_cl/model.smoke.yaml": "128cbdb9dd8d00e333e73d4eb4c3cc210c6411f42376a423e2a3bc39c56f0420",
+    "models/reconstructions/masked_latent.py": "f96321f584ae9f1d4732be8002a118223ff7e5731a5baf18b327037d2b855c8b",
+    "models/backbones/pointmae_standard.py": "110204c88fd8630fb6a6a8e7a649ac4d09aa2518220ea4ad33fbc7979ed6479d"
+  },
+  "interpretation": "Single training-cloud mechanism and optimization checks only; no test metrics."
+}

@@ -1,0 +1,36 @@
+[2026-11-19 00:05:11,444] Protocol=a60e0a4e605d950a3d228884de48d41875b83e7dd35849fb85aff8703c37a6f4 seed=42 device=NVIDIA GeForce RTX 4090 D CUDA_VISIBLE_DEVICES=4
+[2026-11-19 00:05:11,445] Classes=[['fish', 'seahorse', 'toffees'], ['car', 'chicken', 'gemstone'], ['candybar', 'duck', 'starfish'], ['airplane', 'diamond', 'shell']] train=[12, 12, 12, 12] test=[300, 606, 906, 1206]
+[2026-11-19 00:05:14,277] Cache Task 1 [1/12] toffees/train/216_template.pcd
+[2026-11-19 00:05:15,819] Cache Task 1 [2/12] toffees/train/117_template.pcd
+[2026-11-19 00:05:17,374] Cache Task 1 [3/12] toffees/train/251_template.pcd
+[2026-11-19 00:05:18,863] Cache Task 1 [4/12] toffees/train/177_template.pcd
+[2026-11-19 00:05:20,567] Cache Task 1 [5/12] seahorse/train/173_template.pcd
+[2026-11-19 00:05:22,210] Cache Task 1 [6/12] seahorse/train/52_template.pcd
+[2026-11-19 00:05:23,776] Cache Task 1 [7/12] seahorse/train/112_template.pcd
+[2026-11-19 00:05:25,420] Cache Task 1 [8/12] seahorse/train/81_template.pcd
+[2026-11-19 00:05:27,048] Cache Task 1 [9/12] fish/train/176_template.pcd
+[2026-11-19 00:05:28,552] Cache Task 1 [10/12] fish/train/47_template.pcd
+[2026-11-19 00:05:30,074] Cache Task 1 [11/12] fish/train/147_template.pcd
+[2026-11-19 00:05:31,653] Cache Task 1 [12/12] fish/train/94_template.pcd
+[2026-11-19 00:05:31,940] Task 1 PreflightEpoch: [1/500] Step: 12 MaskedMSE=0.70267971 GradNorm=0.666173 LR=0.0001 Time=0.23s
+[2026-11-19 00:05:33,480] Task 1 PreflightEpoch: [2/500] Step: 24 MaskedMSE=0.40139902 GradNorm=0.468980 LR=0.0001 Time=0.46s
+[2026-11-19 00:05:33,569] Restored weights, optimizer and RNG: /data/lxw/C3DAD/experiments/real3d_geometry_cl/runs/sequential_seed42_v1/preflight_resume.pth.tar progress={'task': 0, 'epoch': 1, 'global_step': 12, 'phase': 'train'}
+[2026-11-19 00:05:33,893] Task 1 PreflightEpoch: [2/500] Step: 24 MaskedMSE=0.40139902 GradNorm=0.468980 LR=0.0001 Time=0.32s
+[2026-11-19 21:53:02,184] Protocol=a60e0a4e605d950a3d228884de48d41875b83e7dd35849fb85aff8703c37a6f4 seed=42 device=NVIDIA GeForce RTX 4090 D CUDA_VISIBLE_DEVICES=2
+[2026-11-19 21:53:02,206] Classes=[['fish', 'seahorse', 'toffees'], ['car', 'chicken', 'gemstone'], ['candybar', 'duck', 'starfish'], ['airplane', 'diamond', 'shell']] train=[12, 12, 12, 12] test=[300, 606, 906, 1206]
+[2026-11-19 21:53:02,315] Cache Task 1 [1/12] toffees/train/216_template.pcd
+[2026-11-19 21:53:02,361] Cache Task 1 [2/12] toffees/train/117_template.pcd
+[2026-11-19 21:53:02,402] Cache Task 1 [3/12] toffees/train/251_template.pcd
+[2026-11-19 21:53:02,431] Cache Task 1 [4/12] toffees/train/177_template.pcd
+[2026-11-19 21:53:02,452] Cache Task 1 [5/12] seahorse/train/173_template.pcd
+[2026-11-19 21:53:02,496] Cache Task 1 [6/12] seahorse/train/52_template.pcd
+[2026-11-19 21:53:02,580] Cache Task 1 [7/12] seahorse/train/112_template.pcd
+[2026-11-19 21:53:02,616] Cache Task 1 [8/12] seahorse/train/81_template.pcd
+[2026-11-19 21:53:02,682] Cache Task 1 [9/12] fish/train/176_template.pcd
+[2026-11-19 21:53:02,729] Cache Task 1 [10/12] fish/train/47_template.pcd
+[2026-11-19 21:53:02,756] Cache Task 1 [11/12] fish/train/147_template.pcd
+[2026-11-19 21:53:02,778] Cache Task 1 [12/12] fish/train/94_template.pcd
+[2026-11-19 21:53:03,544] Task 1 PreflightEpoch: [1/500] Step: 12 MaskedMSE=0.70267971 GradNorm=0.666173 LR=0.0001 Time=0.74s
+[2026-11-19 21:53:05,230] Task 1 PreflightEpoch: [2/500] Step: 24 MaskedMSE=0.40139902 GradNorm=0.468980 LR=0.0001 Time=0.48s
+[2026-11-19 21:53:05,323] Restored weights, optimizer and RNG: /data/lxw/C3DAD/experiments/real3d_geometry_cl/runs/sequential_seed42_v1/preflight_resume.pth.tar progress={'task': 0, 'epoch': 1, 'global_step': 12, 'phase': 'train'}
+[2026-11-19 21:53:05,680] Task 1 PreflightEpoch: [2/500] Step: 24 MaskedMSE=0.40139902 GradNorm=0.468980 LR=0.0001 Time=0.36s

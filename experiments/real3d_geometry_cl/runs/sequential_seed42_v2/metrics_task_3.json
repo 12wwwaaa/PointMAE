@@ -1,0 +1,80 @@
+{
+  "stage": 3,
+  "per_class": {
+    "candybar": {
+      "obj-AUROC": 0.5207999999999999,
+      "pixel-AUROC": 0.5439937067649827,
+      "test_clouds": 100
+    },
+    "car": {
+      "obj-AUROC": 0.6164000000000001,
+      "pixel-AUROC": 0.5056767586855968,
+      "test_clouds": 100
+    },
+    "chicken": {
+      "obj-AUROC": 0.6684472934472934,
+      "pixel-AUROC": 0.5976485157185987,
+      "test_clouds": 106
+    },
+    "duck": {
+      "obj-AUROC": 0.6604000000000001,
+      "pixel-AUROC": 0.5395728601828543,
+      "test_clouds": 100
+    },
+    "fish": {
+      "obj-AUROC": 0.6632,
+      "pixel-AUROC": 0.5674072074480973,
+      "test_clouds": 100
+    },
+    "gemstone": {
+      "obj-AUROC": 0.45960000000000006,
+      "pixel-AUROC": 0.4177775874263072,
+      "test_clouds": 100
+    },
+    "seahorse": {
+      "obj-AUROC": 0.6204,
+      "pixel-AUROC": 0.5334860939960715,
+      "test_clouds": 100
+    },
+    "starfish": {
+      "obj-AUROC": 0.7884,
+      "pixel-AUROC": 0.5533444961021111,
+      "test_clouds": 100
+    },
+    "toffees": {
+      "obj-AUROC": 0.6839999999999999,
+      "pixel-AUROC": 0.6310294923971507,
+      "test_clouds": 100
+    }
+  },
+  "mean": {
+    "obj-AUROC": 0.6312941437163659,
+    "pixel-AUROC": 0.5433263020801967
+  },
+  "by_task": {
+    "1": {
+      "obj-AUROC": 0.6558666666666666,
+      "pixel-AUROC": 0.5773075979471065
+    },
+    "2": {
+      "obj-AUROC": 0.5814824311490978,
+      "pixel-AUROC": 0.5070342872768342
+    },
+    "3": {
+      "obj-AUROC": 0.6565333333333333,
+      "pixel-AUROC": 0.5456370210166493
+    }
+  },
+  "new": {
+    "obj-AUROC": 0.6565333333333333,
+    "pixel-AUROC": 0.5456370210166493
+  },
+  "old": {
+    "obj-AUROC": 0.6186745489078822,
+    "pixel-AUROC": 0.5421709426119704
+  },
+  "epoch": 500,
+  "global_step": 18000,
+  "checkpoint": "experiments/real3d_geometry_cl/runs/sequential_seed42_v2/task_3_last.pth.tar",
+  "protocol_id": "790b6a37ab7b52d1832305d0d401fd7d1c6e0bbbf6259dec0266514b6e3b4e89"
+}

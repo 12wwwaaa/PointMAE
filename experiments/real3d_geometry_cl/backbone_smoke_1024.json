@@ -1,0 +1,59 @@
+{
+  "attention": {
+    "forward_max_abs_error": 0.0,
+    "gradients_match": true
+  },
+  "groups": 1024,
+  "torch": "1.13.0+cu117",
+  "checkpoint": "/data/lxw/C3DAD/pretrain_ckp/modelnet_8k.pth",
+  "pointcloud": "/data/lxw/datasets/real3D_down/fish/train/147_template.pcd",
+  "forward_seconds": 0.9665140330325812,
+  "peak_allocated_mib": 923.26416015625,
+  "peak_reserved_mib": 1332.0,
+  "status": "passed",
+  "load": {
+    "strict": true,
+    "matched_tensors": 174,
+    "missing_keys": [],
+    "unexpected_keys": [],
+    "feature_layers": [
+      11
+    ],
+    "feature_channels": 384,
+    "classification_token": true,
+    "registration": "none",
+    "centering": true,
+    "query_chunk": 256
+  },
+  "shapes": {
+    "xyz_features": [
+      1,
+      384,
+      1024
+    ],
+    "center": [
+      1,
+      1024,
+      3
+    ],
+    "ori_idx": [
+      1,
+      1024,
+      128
+    ],
+    "center_idx": [
+      1,
+      1024
+    ]
+  },
+  "input_points": 150000,
+  "repeat_exact": true,
+  "state_unchanged": true,
+  "rng_unchanged": true,
+  "device": "NVIDIA GeForce RTX 4090 D",
+  "source_sha256": {
+    "tools/check_standard_pointmae.py": "643690ec26da865441387b2d8e5bd7a4e70e82af42f43fa3d9c855e859d20fb7",
+    "models/backbones/pointmae_standard.py": "110204c88fd8630fb6a6a8e7a649ac4d09aa2518220ea4ad33fbc7979ed6479d",
+    "models/backbones/pointmae/pointmae.py": "e936c2520e03ae4532d14511b058adab24c1e1911dbefaf24822aa1672abcce2"
+  }
+}

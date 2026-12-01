@@ -1,0 +1,6 @@
+{
+  "branch": "response",
+  "steps": 100,
+  "old_normal_output_mse": 0.04632211724917094,
+  "claim": "mechanism diagnostic only; no benchmark conclusion from 100 steps"
+}

@@ -1,0 +1,1 @@
+{"passed": true, "scope": "CPU KAA layer values/gradients/read/virtual-write/solve", "max_solution_residual": 3.3306690738754696e-16, "write_Wk_gradient_norm": 0.005865793252137821}
